@@ -231,7 +231,7 @@ fun SettingsScreen(
                 GvBadge("فاز ۲", BadgeTone.Dialect)
             }
             Text(
-                text = "نسخهٔ ۰٫۳٫۰ · " + stringResource(R.string.tagline),
+                text = "نسخهٔ ۰٫۳٫۱ · " + stringResource(R.string.tagline),
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 3.dp),
@@ -243,7 +243,7 @@ fun SettingsScreen(
                 modifier = Modifier.padding(top = 3.dp),
             )
             Text(
-                text = "دادهٔ مرجع مازندرانی از ویکی‌واژه با مجوز CC BY-SA 3.0 گرفته شده و نام منبع در همان مدخل نگه داشته می‌شود.",
+                text = "دادهٔ مرجع مازندرانی از ویکی‌واژه با مجوز CC BY-SA 3.0 گرفته شده و نام منبع در همان واژه نگه داشته می‌شود.",
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 8.dp),

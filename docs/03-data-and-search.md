@@ -4,7 +4,7 @@
 
 ```
 Room (SQLite)
-├── entries               مدخل‌ها
+├── entries               واژه‌ها
 ├── senses                معنی‌ها
 ├── examples              مثال‌ها
 ├── dialect_forms         شکل‌های گویشی همان مفهوم
@@ -104,9 +104,9 @@ CREATE TABLE regions (
 ```
 
 - دو زبان پیش‌فرض ساخته می‌شود: `gilaki` (پایه) و `tabari`.
-- `dohezari` با `is_default = 1` زیر گیلکی ساخته می‌شود؛ همهٔ مدخل‌های تازه با همین گویش و منطقهٔ «دوهزار» پیش‌پر می‌شوند.
+- `dohezari` با `is_default = 1` زیر گیلکی ساخته می‌شود؛ همهٔ واژه‌های تازه با همین گویش و منطقهٔ «دوهزار» پیش‌پر می‌شوند.
 - کاربر می‌تواند زیر **هر دو زبان** گویش جدید اضافه کند (`is_custom = 1`)، مثلاً «دوهزار بالا» یا «کلارستاق شرقی». گویش پیش‌فرض حذف نمی‌شود، فقط بایگانی.
-- زبان مدخل از `dialect.language_id` مشتق می‌شود؛ ستون جداگانه در `entries` لازم نیست.
+- زبان واژه از `dialect.language_id` مشتق می‌شود؛ ستون جداگانه در `entries` لازم نیست.
 - معادل‌ها در جدول `dialect_forms` هستند و هیچ‌کدام اجباری نیستند:
 
 ```sql
@@ -135,7 +135,7 @@ CREATE TABLE dialect_forms (
 6. ورود داده **همیشه** پیش‌نمایش دارد: «۳۶ واژه، ۰ تکراری، ۳۶ پیش‌نویس».
 7. فایل seed جزو بکاپ نیست؛ فقط دادهٔ وارد‌شده بکاپ می‌شود.
 
-نگاشت فیلدهای سادهٔ seed به مدل کامل: `gloss` → `senses[0].glossFa`، `definition` → `senses[0].definitionFa`، `examples` → `senses[0].examples`، `plural` و `verbForms` مستقیم روی مدخل، و `dialectForms` به جدول `dialect_forms`.
+نگاشت فیلدهای سادهٔ seed به مدل کامل: `gloss` → `senses[0].glossFa`، `definition` → `senses[0].definitionFa`، `examples` → `senses[0].examples`، `plural` و `verbForms` مستقیم روی واژه، و `dialectForms` به جدول `dialect_forms`.
 
 ---
 
@@ -206,7 +206,7 @@ CREATE VIRTUAL TABLE entries_fts USING fts5(
 
 > برای تضمین وجود FTS5 با توکنایزر مناسب روی همهٔ دستگاه‌ها، از **SQLite بسته‌بندی‌شده** (`androidx.sqlite:sqlite-bundled`) استفاده می‌کنیم، نه SQLite سیستم.
 
-کارایی هدف: ۱۰٬۰۰۰ مدخل، جستجو زیر ۱۰۰ms روی گوشی میان‌رده.
+کارایی هدف: ۱۰٬۰۰۰ واژه، جستجو زیر ۱۰۰ms روی گوشی میان‌رده.
 
 **فیلترها** روی `languages` / `dialects` اعمال می‌شوند، نه روی متن: «گیلکی» همهٔ گویش‌های زیرمجموعه را می‌آورد و «دوهزاری» فقط همان گویش را.
 
@@ -239,14 +239,14 @@ CREATE TABLE revisions (
   id TEXT PRIMARY KEY,
   entry_id TEXT NOT NULL,
   revision INTEGER NOT NULL,
-  snapshot_json TEXT NOT NULL,   -- کل مدخل در آن لحظه
+  snapshot_json TEXT NOT NULL,   -- کل واژه در آن لحظه
   change_note TEXT,
   actor TEXT,                    -- human | ai
   created_at INTEGER NOT NULL
 );
 ```
 
-- «بازگردانی به نسخهٔ قبل» برای هر مدخل ممکن است.
+- «بازگردانی به نسخهٔ قبل» برای هر واژه ممکن است.
 - تغییرات AI با `actor='ai'` مشخص می‌شوند تا قابل ردیابی باشد.
 
 ---
@@ -258,7 +258,7 @@ CREATE TABLE revisions (
 ```
 giltap-backup-2026-12-12.zip
 ├── manifest.json      { schemaVersion, appVersion, createdAt, counts }
-├── entries.jsonl      هر خط یک مدخل کامل
+├── entries.jsonl      هر خط یک واژه کامل
 ├── dialects.json
 ├── sources.json
 ├── tags.json
@@ -269,7 +269,7 @@ giltap-backup-2026-12-12.zip
 - خروجی‌های افزودنی: CSV (برای Excel)، JSON (برای پژوهش)، PDF (برای چاپ فرهنگ)، Markdown (برای وب).
 - اشتراک‌گذاری با SAF انجام می‌شود (بدون نیاز به مجوز ذخیره‌سازی).
 
-**بازیابی:** بررسی نسخه → پیش‌نمایش تعداد مدخل‌ها → انتخاب «ادغام» یا «جایگزینی».
+**بازیابی:** بررسی نسخه → پیش‌نمایش تعداد واژه‌ها → انتخاب «ادغام» یا «جایگزینی».
 
 ---
 

@@ -53,7 +53,7 @@ app/src/main/java/ir/gilan/giltap/
 │   └── ui/            تم، اجزای مشترک، فونت
 ├── feature/
 │   ├── home/          فهرست و جستجو
-│   ├── entry/         نمایش مدخل
+│   ├── entry/         نمایش واژه
 │   ├── capture/       شیت ثبت، ضبط، رونویسی
 │   ├── review/        بازبینی پیش‌نویس AI
 │   ├── form/          فرم دستی
@@ -61,7 +61,7 @@ app/src/main/java/ir/gilan/giltap/
 ├── domain/
 │   ├── model/         Entry, Sense, DialectForm…
 │   ├── repository/    رابط‌ها
-│   └── usecase/       ساخت مدخل، اعتبارسنجی، خروجی
+│   └── usecase/       ساخت واژه، اعتبارسنجی، خروجی
 └── GilTapApp.kt
 ```
 
