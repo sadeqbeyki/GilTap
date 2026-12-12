@@ -37,8 +37,10 @@ object PersianText {
         return SPACES.replace(s, " ").trim()
     }
 
-    fun toPersianDigits(input: String): String = buildString(input.length) {
-        for (ch in input) {
+    /** Collapses runs of whitespace but keeps diacritics and letter forms intact. */
+    fun tidySpaces(input: String): String = SPACES.replace(input.trim(), " ")
+
+    fun toPersianDigits(input: String): String = buildString(input.length) {        for (ch in input) {
             append(
                 when (ch) {
                     '0' -> '۰'; '1' -> '۱'; '2' -> '۲'; '3' -> '۳'; '4' -> '۴'

@@ -1,6 +1,7 @@
 package ir.gilan.giltap.ui.entry
 
 import android.content.Intent
+import android.media.MediaPlayer
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -37,6 +38,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -57,8 +59,10 @@ import ir.gilan.giltap.ui.components.fa
 import ir.gilan.giltap.ui.theme.GilTapTheme
 import ir.gilan.giltap.ui.theme.RomanStyle
 import ir.gilan.giltap.util.Dates
+import kotlinx.coroutines.launch
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.json.Json
+import java.io.File
 
 
 @Composable
@@ -71,6 +75,7 @@ fun EntryScreen(
     val message by viewModel.message.collectAsStateWithLifecycle()
     val snackbar = remember { SnackbarHostState() }
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
 
     LaunchedEffect(message) {
         val text = message ?: return@LaunchedEffect
@@ -107,6 +112,13 @@ fun EntryScreen(
                     onRejectForm = { viewModel.decideForm(it, "rejected") },
                     onRestore = viewModel::restore,
                     onEdit = onEdit,
+                    onPlayAudio = {
+                        if (!playPronunciation(context, entry.entry.audioPath)) {
+                            scope.launch {
+                                snackbar.showSnackbar("صدای تلفظ برای این واژه ثبت نشده است")
+                            }
+                        }
+                    },
                     onShare = {
                         val text = buildString {
                             append(entry.entry.headword)
@@ -170,6 +182,7 @@ private fun EntryContent(
     onRejectForm: (Long) -> Unit,
     onRestore: (EntryRevisionEntity) -> Unit,
     onEdit: () -> Unit,
+    onPlayAudio: () -> Unit,
     onShare: () -> Unit,
 ) {
     val extras = GilTapTheme.colors
@@ -208,13 +221,18 @@ private fun EntryContent(
                     .size(40.dp)
                     .clip(CircleShape)
                     .background(extras.greenTint)
-                    .border(1.dp, extras.greenSoft.copy(alpha = 0.25f), CircleShape),
+                    .border(1.dp, extras.greenSoft.copy(alpha = 0.25f), CircleShape)
+                    .clickable(onClick = onPlayAudio),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
                     imageVector = Icons.Filled.PlayArrow,
-                    contentDescription = "پخش تلفظ",
-                    tint = scheme.primary,
+                    contentDescription = if (e.audioPath != null) "پخش تلفظ" else "تلفظ ثبت نشده",
+                    tint = if (e.audioPath != null) {
+                        scheme.primary
+                    } else {
+                        scheme.onSurfaceVariant.copy(alpha = 0.5f)
+                    },
                 )
             }
         }
@@ -659,4 +677,23 @@ private fun parseList(raw: String?): List<String> {
     return runCatching {
         Json.decodeFromString<List<String>>(raw)
     }.getOrDefault(emptyList())
+}
+
+/** Plays the entry's on-device pronunciation file; false when none exists. */
+private fun playPronunciation(context: android.content.Context, relativePath: String?): Boolean {
+    if (relativePath.isNullOrBlank()) return false
+    val file = File(context.filesDir, relativePath)
+    if (!file.exists()) return false
+    return runCatching {
+        MediaPlayer().apply {
+            setDataSource(file.absolutePath)
+            setOnCompletionListener { it.release() }
+            setOnErrorListener { player, _, _ ->
+                player.release()
+                true
+            }
+            prepare()
+            start()
+        }
+    }.isSuccess
 }

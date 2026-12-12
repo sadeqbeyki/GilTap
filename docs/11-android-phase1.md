@@ -1,6 +1,6 @@
-# فاز ۱ — اپ اندروید: مرور و جستجو
+# فاز ۱ و ۲ — اپ اندروید: مرور، جستجو، ویرایش و ثبت
 
-این سند وضعیت کد فاز ۱ را ثبت می‌کند: چه چیزی ساخته شد، داده چگونه وارد می‌شود و چطور اجرا/ساخت می‌شود.
+این سند وضعیت کد فاز ۱ و ۲ را ثبت می‌کند: چه چیزی ساخته شد، داده چگونه وارد می‌شود و چطور اجرا/ساخت می‌شود.
 
 ## ۱. چه چیزی در این فاز هست
 
@@ -17,9 +17,13 @@
 | ویرایش کامل واژه + تاریخچهٔ نسخه و بازگردانی | ✅ فاز ۲ |
 | تأیید/رد پیشنهاد معادل (نوشتن `status`) | ✅ فاز ۲ |
 | نمایش معادل انگلیسی (فیلد اختیاری) | ✅ فاز ۲ |
-| ضبط صدا، تبدیل گفتار، ساختاردهی با Gemini، ثبت واژهٔ تازه | ⏳ ادامهٔ فاز ۲ |
+| ثبت واژهٔ تازه با صدا/متن و قالب سریع | ✅ فاز ۲ |
+| ضبط تلفظ + پخش از صفحهٔ واژه | ✅ فاز ۲ |
+| تبدیل گفتار فارسی روی دستگاه | ✅ فاز ۲ |
+| ساختاردهی اختیاری با Gemini و کلید کاربر | ✅ فاز ۲ |
 
-> صفحهٔ «ثبت واژهٔ تازه» هنوز فقط مسیرها را نشان می‌دهد و با پیام «در فاز ۲ فعال می‌شود» برمی‌گردد؛ هیچ داده‌ای جعلی ذخیره نمی‌شود.
+> در «ثبت واژهٔ تازه»، هیچ فیلدی حدس زده نمی‌شود: قالب سریع فقط چهار بخش صریح را پر می‌کند،
+> متن آزاد در «کاربرد و نکته» می‌نشیند و Gemini هم فقط پس از لمس صریح کاربر و در فرم قابل‌ویرایش اجرا می‌شود.
 
 ## ۲. ساختار پروژه
 
@@ -29,31 +33,36 @@ app/src/main/
 ├── java/ir/gilan/giltap/
 │   ├── GilTapApp.kt                    Application + import اولیه
 │   ├── MainActivity.kt
+│   ├── audio/  AudioRecorder.kt · SpeechToText.kt
 │   ├── data/
-│   │   ├── DictionaryRepository.kt
+│   │   ├── DictionaryRepository.kt · NewEntryDraft.kt
+│   │   ├── ai/GeminiClient.kt
 │   │   ├── local/  Entities.kt · DictionaryDao.kt · AppDatabase.kt
-│   │   ├── prefs/  UserPrefs.kt         (DataStore: راهنمای سریع)
+│   │   ├── prefs/  UserPrefs.kt · SecretCodec.kt   (DataStore + Keystore)
+│   │   ├── revision/ EntrySnapshot.kt
 │   │   └── seed/   SeedModels.kt · SeedImporter.kt
 │   ├── ui/
 │   │   ├── GilTapAppRoot.kt            NavHost + نوار پایین
-│   │   ├── components/Components.kt    نشان، چیپ، جستجو، ردیف واژه…
+│   │   ├── components/ Components.kt · AutoFitText.kt
 │   │   ├── home/    HomeScreen.kt · HomeViewModel.kt
 │   │   ├── entry/   EntryScreen.kt · EntryViewModel.kt
-│   │   ├── capture/ CaptureScreen.kt
+│   │   ├── edit/    EditScreen.kt · EditViewModel.kt
+│   │   ├── capture/ CaptureScreen.kt · CaptureViewModel.kt
 │   │   ├── settings/SettingsScreen.kt · SettingsViewModel.kt
 │   │   └── theme/   Color.kt · Type.kt · Shape.kt · Theme.kt
-│   └── util/PersianText.kt             نرمال‌سازی مشترک ذخیره/جستجو
+│   └── util/  PersianText.kt · Dates.kt · QuickAddParser.kt
 └── res/  font/ (وزیرمتن ×۳، Gentium) · drawable · mipmap-anydpi-v26 · xml · values(-night)
 ```
 
-## ۳. مدل داده (Room v2)
+## ۳. مدل داده (Room v3)
 
 - `languages` → `dialects` (کلید خارجی، حذف آبشاری)
-- `entries` با `languageId`/`dialectId`، `normalized` ایندکس‌شده برای جستجو، `tags` و `needsReview` به‌صورت `|`-جدا، `english` (لیست `|`-جدا)
+- `entries` با `languageId`/`dialectId`، `normalized` ایندکس‌شده برای جستجو، `tags` و `needsReview` به‌صورت `|`-جدا، `english` (لیست `|`-جدا)، `audioPath` (مسیر نسبی زیر `filesDir`)
 - `senses`، `examples`، `dialect_forms` (با `status` و `source`)، `verb_forms` (آرایه‌های صیغه به‌صورت JSON)
 - `entry_revisions` برای تاریخچه؛ هر ردیف یک snapshot کامل JSON + نوع اقدام + خلاصهٔ فارسی
 - `EntryWithDetails` همهٔ روابط را در یک کوئری `@Transaction` می‌آورد.
 - مهاجرت `1→2`: افزودن `entries.english` و `senses.glossEn` + ساخت `entry_revisions` و ایندکس آن.
+- مهاجرت `2→3`: افزودن `entries.audioPath` برای فایل تلفظ روی دستگاه.
 
 قواعد مهم:
 
@@ -62,6 +71,7 @@ app/src/main/
 3. همهٔ ردیف‌های seed با `status = draft` و `romanStatus = approximate` وارد می‌شوند؛ هیچ‌چیز «تأییدشده» علامت نمی‌خورد.
 4. معادل‌های طبری موجود در seed با `status = reported` می‌آیند و در UI زیر «پیشنهاد از منابع · تأییدنشده» نمایش داده می‌شوند.
 5. هر ایمپورت seed یک نسخهٔ «ایجاد واژه» در `entry_revisions` می‌سازد تا از روز اول تاریخچه داشته باشد.
+6. واژهٔ کاربر `usr-<epochMillis>` نام می‌گیرد، با `version = 1` و نسخهٔ «ایجاد واژه» ذخیره می‌شود و فایل تلفظش از `audio/drafts/` به `audio/<entryId>/pronunciation.m4a` منتقل می‌شود.
 
 ## ۴. اجرا
 
@@ -79,12 +89,12 @@ app/src/main/
 
 | بررسی | نتیجه |
 |---|---|
-| `:app:assembleDebug` | ✅ موفق — `app/build/outputs/apk/debug/app-debug.apk` (~۱۷٫۸ مگابایت) |
-| `:app:testDebugUnitTest` | ✅ ۹ آزمون، ۰ شکست (`PersianTextTest`) |
+| `:app:assembleDebug` | ✅ موفق — `app/build/outputs/apk/debug/app-debug.apk` (~۱۸ مگابایت) |
+| `:app:testDebugUnitTest` | ✅ ۱۹ آزمون، ۰ شکست (`PersianTextTest` ۹ + `QuickAddParserTest` ۶ + `GeminiJsonTest` ۴) |
 | `:app:lintDebug` | ✅ ۰ خطا، ۴۰ هشدار (نسخه‌های جدیدتر کتابخانه‌ها و چند نکتهٔ سبک) |
-| خروجی Room | ✅ `app/schemas/ir.gilan.giltap.data.local.AppDatabase/2.json` |
+| خروجی Room | ✅ `app/schemas/ir.gilan.giltap.data.local.AppDatabase/3.json` |
 | محتوای APK | ✅ `assets/seed/dohezari-seed.json` + هر چهار فونت |
-| خروجی نصب‌شدنی | ✅ `dist/giltap-0.2.0-debug.apk` |
+| خروجی نصب‌شدنی | ✅ `dist/giltap-0.3.0-debug.apk` |
 
 > این ساخت روی ماشینی انجام شد که JDK و Android SDK نصب‌شده نداشت؛ ابزارها به‌صورت موقت در
 > `%LOCALAPPDATA%\Temp\opencode\giltap-build` نصب شدند. برای کار روزمره، نصب Android Studio
@@ -100,7 +110,7 @@ ZWNJ→فاصله، ارقام فارسی/عربی→لاتین، جمع‌شد�
 - **اعداد فارسی** با `fa()` در UI؛ داده‌ها همیشه لاتین ذخیره می‌شوند.
 - **بدون shadow**: همهٔ کارت‌ها ۱dp border + گوشهٔ ۱۶–۱۷dp، مطابق `docs/10-design-system.md`.
 - **واژه‌های ناتمام**: بنر بالای فهرست از `needsReview` ساخته می‌شود و به اولین مدخل ناتمام می‌رود.
-- **پیشنهادها در فاز ۱ فقط خواندنی‌اند**؛ دکمه‌های تأیید/رد در فاز ۲ به `dialect_forms.status` وصل می‌شوند.
+- **پیشنهادها** در فاز ۱ فقط خواندنی بودند؛ از فاز ۲ دکمه‌های تأیید/رد به `dialect_forms.status` وصل شده‌اند و نسخه ثبت می‌کنند.
 
 ## ۶. فاز ۲ — پیشرفت
 
@@ -112,10 +122,10 @@ ZWNJ→فاصله، ارقام فارسی/عربی→لاتین، جمع‌شد�
 | تاریخچهٔ نسخه‌ها + بازگردانی | ✅ |
 | تأیید/رد پیشنهاد معادل با ثبت نسخه | ✅ |
 | فیلد انگلیسی در مدل، فرم ویرایش، نمایش و جستجو | ✅ |
-| ضبط صدا + ذخیره در `files/audio/<entryId>/` | ⏳ |
-| SpeechRecognizer فارسی → پیش‌نویس | ⏳ |
-| Gemini اختیاری با کلید کاربر | ⏳ |
-| فرم ثبت واژهٔ تازه (Capture) | ⏳ |
+| ضبط صدا + ذخیره در `files/audio/<entryId>/` | ✅ |
+| SpeechRecognizer فارسی → پیش‌نویس | ✅ |
+| Gemini اختیاری با کلید کاربر | ✅ |
+| فرم ثبت واژهٔ تازه (Capture) | ✅ |
 
 ### نکات پیاده‌سازی فاز ۲
 
@@ -125,11 +135,18 @@ ZWNJ→فاصله، ارقام فارسی/عربی→لاتین، جمع‌شد�
 - بازگردانی snapshot را روی فیلدهای اصلی و وضعیت معادل‌ها اعمال می‌کند و خودش نسخهٔ تازه می‌سازد؛ تاریخ پاک نمی‌شود.
 - تاریخ شمسی با `android.icu` و تقویم فارسی ساخته می‌شود و اگر در دسترس نبود به میلادی برمی‌گردد (`util/Dates.kt`).
 - جستجوی خانه حالا `english` و `glossEn` را هم می‌گردد.
+- `CaptureViewModel` چهار مرحله دارد: انتخاب روش، صدا، نوشتن، بازبینی. ضبط تلفظ و تشخیص گفتار جدا هستند تا میکروفن هم‌زمان درگیر نشود.
+- `AudioRecorder` با AAC در `audio/drafts/` ضبط می‌کند؛ `AudioStore.adopt` فایل را هنگام ذخیره به `audio/<entryId>/pronunciation.m4a` می‌برد و `EntryScreen` آن را با `MediaPlayer` پخش می‌کند.
+- `SpeechToText` از `SpeechRecognizer` با `fa-IR` و `EXTRA_PREFER_OFFLINE` استفاده می‌کند؛ روی API 31+ ابتدا موتور روی‌دستگاه را امتحان می‌کند و در نبود مدل، پیام روشن و بازگشت به نوشتن می‌دهد.
+- `QuickAddParser` چهار بخش قالب سریع را می‌خواند؛ متن آزاد هرگز سرشناسه نمی‌شود و در نکته می‌نشیند.
+- `GeminiClient` با `HttpURLConnection` و `responseMimeType = application/json` کار می‌کند، JSON را از پاسخ استخراج می‌کند و همهٔ فیلدها را در فرم بازبینی می‌گذارد.
+- `SecretCodec` کلید API را با AES-GCM/Keystore رمز می‌کند؛ `UserPrefs` فقط وضعیت «کلید ذخیره شده» را به UI می‌دهد، نه خود کلید.
+- مهاجرت `2→3` ستون `entries.audioPath` را اضافه می‌کند و اسکیمای Room تا نسخهٔ ۳ ذخیره شده است.
 
-## ۷. گام بعد (ادامهٔ فاز ۲)
+## ۷. گام بعد
 
-1. ضبط صدا (MediaRecorder) + ذخیرهٔ فایل در `files/audio/<entryId>/`.
-2. تبدیل گفتار روی دستگاه (SpeechRecognizer فارسی) → پیش‌نویس.
-3. اتصال اختیاری Gemini با کلید کاربر (DataStore رمزنگاری‌شده) + بازبینی پیش‌نویس.
-4. فرم ثبت واژهٔ تازه و اتصال به همان مسیر نسخه‌دار.
-5. آزمون دستی روی دستگاه + به‌روزرسانی `docs/05-screens.md` و prototype.
+1. آزمون دستی روی دستگاه: مجوز میکروفن، مدل فارسی آفلاین، ضبط/پخش و Gemini با کلید واقعی.
+2. خواندن تصویر/کاغذ (دکمهٔ فعلی غیرفعال است).
+3. پشتیبان‌گیری/بازیابی داخلی برای واژه‌های کاربر و فایل‌های صوتی.
+4. صادرات CSV/JSON و اشتراک‌گذاری مدخل.
+5. امضای release، سیاست حریم خصوصی و بسته‌بندی Play.

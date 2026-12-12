@@ -37,6 +37,7 @@ data class EntrySnapshot(
     val definitionFa: String? = null,
     val note: String? = null,
     val plural: String? = null,
+    val audioPath: String? = null,
     val english: List<String> = emptyList(),
     val tags: List<String> = emptyList(),
     val forms: List<FormSnapshot> = emptyList(),
@@ -59,6 +60,7 @@ data class EntrySnapshot(
             definitionFa = entry.senses.firstOrNull()?.definitionFa ?: entry.entry.definition,
             note = entry.entry.note,
             plural = entry.entry.plural,
+            audioPath = entry.entry.audioPath,
             english = entry.entry.englishList(),
             tags = entry.tags,
             forms = entry.dialectForms.map {

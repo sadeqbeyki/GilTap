@@ -8,6 +8,7 @@ import ir.gilan.giltap.data.local.EntryEntity
 import ir.gilan.giltap.data.local.EntryRevisionEntity
 import ir.gilan.giltap.data.local.EntryWithDetails
 import ir.gilan.giltap.data.local.LanguageEntity
+import ir.gilan.giltap.data.local.SenseEntity
 import ir.gilan.giltap.data.revision.EntrySnapshot
 import ir.gilan.giltap.data.revision.FormSnapshot
 import ir.gilan.giltap.data.seed.SeedImporter
@@ -29,6 +30,90 @@ class DictionaryRepository(
     suspend fun addDialect(dialect: DialectEntity) = dao.insertDialects(listOf(dialect))
 
     suspend fun ensureSeed(): Int = SeedImporter(context, dao).importIfEmpty()
+
+    /**
+     * Creates a user entry (always a draft, version 1) and adopts the optional
+     * pronunciation recording into `files/audio/<id>/`. Returns the new id.
+     */
+    suspend fun createEntry(draft: NewEntryDraft, draftAudio: java.io.File?): String? {
+        val headword = PersianText.tidySpaces(draft.headword)
+        val gloss = PersianText.tidySpaces(draft.glossFa)
+        if (headword.isEmpty() || gloss.isEmpty()) return null
+
+        val now = System.currentTimeMillis()
+        val id = "usr-$now"
+        val audioPath = draftAudio?.let { ir.gilan.giltap.audio.AudioStore.adopt(context, id, it) }
+        val roman = draft.roman?.trim()?.ifBlank { null }
+        val definition = draft.definitionFa?.trim()?.ifBlank { null }
+        val needsReview = buildList {
+            if (roman == null) add("آوانگاری")
+            if (draft.glossEn.isNullOrBlank() && draft.english.isEmpty()) add("معادل انگلیسی")
+            if (definition == null) add("تعریف")
+            add("جملهٔ نمونه")
+        }
+
+        val entry = EntryEntity(
+            id = id,
+            headword = headword,
+            normalized = PersianText.normalize(headword),
+            roman = roman,
+            romanStatus = "approximate",
+            pos = draft.pos.trim().ifBlank { "اسم" },
+            languageId = draft.languageId,
+            dialectId = draft.dialectId,
+            region = draft.region?.trim()?.ifBlank { null },
+            plural = draft.plural?.trim()?.ifBlank { null },
+            definition = definition,
+            note = draft.note?.trim()?.ifBlank { null },
+            audioPath = audioPath,
+            english = draft.english.map { it.trim() }.filter { it.isNotEmpty() }
+                .joinToString("|").ifBlank { null },
+            tags = draft.tags.map { it.trim() }.filter { it.isNotEmpty() }.joinToString("|"),
+            needsReview = needsReview.joinToString("|"),
+            status = "draft",
+            version = 1,
+            createdAt = now,
+            updatedAt = now,
+        )
+        val sense = SenseEntity(
+            entryId = id,
+            glossFa = gloss,
+            definitionFa = definition,
+            glossEn = draft.glossEn?.trim()?.ifBlank { null },
+            sortOrder = 0,
+        )
+        val snapshot = EntrySnapshot(
+            headword = entry.headword,
+            roman = entry.roman,
+            pos = entry.pos,
+            glossFa = gloss,
+            glossEn = sense.glossEn,
+            definitionFa = definition,
+            note = entry.note,
+            plural = entry.plural,
+            audioPath = audioPath,
+            english = entry.englishList(),
+            tags = entry.tagList(),
+        )
+        val revision = EntryRevisionEntity(
+            entryId = id,
+            version = 1,
+            action = "create",
+            summary = "ایجاد واژه",
+            snapshot = snapshot.toJson(),
+            createdAt = now,
+        )
+        return runCatching {
+            dao.insertNewEntry(entry, sense, revision)
+            id
+        }.getOrElse {
+            // Nothing was written, so do not leave an orphan recording behind.
+            audioPath?.let { path ->
+                java.io.File(context.filesDir, path).parentFile?.deleteRecursively()
+            }
+            null
+        }
+    }
 
     /**
      * Saves the editable core and appends a revision. Returns the new version,
@@ -183,6 +268,7 @@ class DictionaryRepository(
         definitionFa = definitionFa,
         note = entry.note,
         plural = entry.plural,
+        audioPath = entry.audioPath,
         english = entry.englishList(),
         tags = entry.tagList(),
         forms = forms.map { it.toSnapshot() },

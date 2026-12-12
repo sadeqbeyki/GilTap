@@ -60,6 +60,17 @@ interface DictionaryDao {
     suspend fun insertRevision(revision: EntryRevisionEntity): Long
 
     @Transaction
+    suspend fun insertNewEntry(
+        entry: EntryEntity,
+        sense: SenseEntity,
+        revision: EntryRevisionEntity,
+    ) {
+        insertEntries(listOf(entry))
+        insertSenses(listOf(sense))
+        insertRevision(revision)
+    }
+
+    @Transaction
     suspend fun saveEntryWithRevision(
         entry: EntryEntity,
         glossFa: String,

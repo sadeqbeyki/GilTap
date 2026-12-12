@@ -6,6 +6,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -18,6 +19,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -28,15 +30,25 @@ import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import ir.gilan.giltap.R
@@ -53,8 +65,18 @@ fun SettingsScreen(
     bottomPadding: androidx.compose.ui.unit.Dp = 92.dp,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    val message by viewModel.message.collectAsStateWithLifecycle()
     val extras = GilTapTheme.colors
     val context = LocalContext.current
+    val snackbar = remember { SnackbarHostState() }
+    var keyText by remember { mutableStateOf("") }
+    var modelText by remember(state.geminiModel) { mutableStateOf(state.geminiModel) }
+
+    LaunchedEffect(message) {
+        val text = message ?: return@LaunchedEffect
+        snackbar.showSnackbar(text)
+        viewModel.consumeMessage()
+    }
 
     fun open(url: String) {
         runCatching {
@@ -62,6 +84,7 @@ fun SettingsScreen(
         }
     }
 
+    Box(Modifier.fillMaxSize()) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -111,6 +134,67 @@ fun SettingsScreen(
                 onClick = onRestoreTip,
             )
 
+            SettingsTitle("هوش مصنوعی (اختیاری)")
+            Text(
+                text = "کلید Gemini فقط روی همین دستگاه و با Android Keystore رمزنگاری می‌شود. بدون کلید، همهٔ مسیرها دستی کار می‌کنند.",
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(start = 2.dp, bottom = 8.dp),
+            )
+            OutlinedTextField(
+                value = keyText,
+                onValueChange = { keyText = it },
+                label = { Text("کلید API گوگل") },
+                placeholder = { Text(if (state.hasGeminiKey) "کلید ذخیره شده است" else "AIza…") },
+                singleLine = true,
+                visualTransformation = PasswordVisualTransformation(),
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
+                shape = RoundedCornerShape(12.dp),
+                modifier = Modifier.fillMaxWidth(),
+            )
+            Row(
+                modifier = Modifier.fillMaxWidth().padding(top = 2.dp),
+                horizontalArrangement = Arrangement.End,
+            ) {
+                if (state.hasGeminiKey) {
+                    TextButton(onClick = viewModel::clearGeminiKey) {
+                        Text("حذف کلید", color = extras.danger)
+                    }
+                }
+                TextButton(
+                    onClick = {
+                        viewModel.saveGeminiKey(keyText)
+                        keyText = ""
+                    },
+                    enabled = keyText.isNotBlank(),
+                ) {
+                    Text("ذخیرهٔ کلید", fontWeight = FontWeight.Bold)
+                }
+            }
+            OutlinedTextField(
+                value = modelText,
+                onValueChange = { modelText = it },
+                label = { Text("نام مدل") },
+                singleLine = true,
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Ascii),
+                shape = RoundedCornerShape(12.dp),
+                modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
+            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.End,
+            ) {
+                TextButton(onClick = { viewModel.saveGeminiModel(modelText) }) {
+                    Text("ذخیرهٔ مدل")
+                }
+            }
+            Text(
+                text = if (state.hasGeminiKey) "وضعیت: کلید تنظیم شده است ✓" else "وضعیت: کلید تنظیم نشده — فقط دستی",
+                style = MaterialTheme.typography.labelSmall,
+                color = if (state.hasGeminiKey) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(start = 2.dp, bottom = 4.dp),
+            )
+
             SettingsTitle("منابع و مجوزها")
             SettingRow(
                 icon = Icons.Filled.Info,
@@ -144,16 +228,16 @@ fun SettingsScreen(
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurface,
                 )
-                GvBadge("فاز ۱", BadgeTone.Dialect)
+                GvBadge("فاز ۲", BadgeTone.Dialect)
             }
             Text(
-                text = "نسخهٔ ۰٫۱٫۰ · " + stringResource(R.string.tagline),
+                text = "نسخهٔ ۰٫۳٫۰ · " + stringResource(R.string.tagline),
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 3.dp),
             )
             Text(
-                text = "همه‌چیز روی گوشی شما می‌ماند.",
+                text = "همه‌چیز روی گوشی شما می‌ماند؛ صدا و کلید API هم از دستگاه بیرون نمی‌روند.",
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 3.dp),
@@ -172,6 +256,12 @@ fun SettingsScreen(
             )
             Spacer(Modifier.height(20.dp))
         }
+    }
+
+    SnackbarHost(
+        hostState = snackbar,
+        modifier = Modifier.align(Alignment.BottomCenter).padding(16.dp),
+    )
     }
 }
 

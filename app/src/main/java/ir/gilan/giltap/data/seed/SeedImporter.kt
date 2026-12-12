@@ -78,6 +78,7 @@ class SeedImporter(
                 plural = e.plural,
                 definition = e.definition,
                 note = e.note,
+                audioPath = null,
                 english = null,
                 tags = e.tags.joinToString("|"),
                 needsReview = e.needsReview.joinToString("|"),

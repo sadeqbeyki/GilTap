@@ -19,6 +19,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import ir.gilan.giltap.GilTapApp
 import ir.gilan.giltap.ui.capture.CaptureScreen
+import ir.gilan.giltap.ui.capture.CaptureViewModel
 import ir.gilan.giltap.ui.components.GvBottomBar
 import ir.gilan.giltap.ui.entry.EntryScreen
 import ir.gilan.giltap.ui.entry.EntryViewModel
@@ -105,12 +106,27 @@ fun GilTapAppRoot() {
             }
 
             composable(ROUTE_CAPTURE) {
-                CaptureScreen(onClose = { navController.popBackStack() })
+                val viewModel: CaptureViewModel = viewModel(
+                    factory = CaptureViewModel.factory(
+                        context = context,
+                        repository = app.repository,
+                        prefs = app.prefs,
+                    ),
+                )
+                CaptureScreen(
+                    viewModel = viewModel,
+                    onClose = { navController.popBackStack() },
+                    onSaved = { id ->
+                        navController.navigate("entry/$id") {
+                            popUpTo(ROUTE_CAPTURE) { inclusive = true }
+                        }
+                    },
+                )
             }
 
             composable(ROUTE_SETTINGS) {
                 val viewModel: SettingsViewModel = viewModel(
-                    factory = SettingsViewModel.factory(app.repository),
+                    factory = SettingsViewModel.factory(app.repository, app.prefs),
                 )
                 SettingsScreen(
                     viewModel = viewModel,

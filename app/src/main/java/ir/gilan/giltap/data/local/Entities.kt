@@ -54,6 +54,8 @@ data class EntryEntity(
     val plural: String?,
     val definition: String?,
     val note: String?,
+    /** Relative path under filesDir, e.g. audio/usr-123/pronunciation.m4a */
+    val audioPath: String?,
     /** Optional English equivalents, "|"-joined. Filled in a later phase. */
     val english: String?,
     /** "|"-joined tags. */
