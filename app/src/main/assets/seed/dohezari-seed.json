@@ -1,0 +1,383 @@
+{
+  "format": "giltap-seed",
+  "version": 2,
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "source": { "type": "user-provided", "label": "فهرست واژگان دوهزاری + اصلاحات گویشور" },
+  "languages": [
+    {
+      "id": "gilaki",
+      "name": "گیلکی",
+      "code": "glk",
+      "isBase": true,
+      "note": "زبان پایهٔ این فرهنگ. دوهزاری گویش پایهٔ آن است."
+    },
+    {
+      "id": "tabari",
+      "name": "طبری (مازندرانی)",
+      "code": "mzn",
+      "isBase": false,
+      "note": "زبان همسایهٔ گیلکی؛ معادل‌های آن اختیاری‌اند."
+    }
+  ],
+  "dialects": [
+    { "id": "dohezari", "name": "دوهزاری", "languageId": "gilaki", "region": "دوهزار", "isDefault": true, "isCustom": false },
+    { "id": "rashti", "name": "گیلکی رشت", "languageId": "gilaki", "region": "رشت", "isDefault": false, "isCustom": false },
+    { "id": "galeshi", "name": "گالشی", "languageId": "gilaki", "region": "دیلمان و اشکور", "isDefault": false, "isCustom": false },
+    { "id": "daylami", "name": "دیلمی", "languageId": "gilaki", "region": "دیلمان", "isDefault": false, "isCustom": false },
+    { "id": "lahijani", "name": "لاهیجانی", "languageId": "gilaki", "region": "لاهیجان", "isDefault": false, "isCustom": false },
+    { "id": "sari", "name": "مازندرانی ساری", "languageId": "tabari", "region": "ساری", "isDefault": false, "isCustom": false },
+    { "id": "babeli", "name": "بابلی", "languageId": "tabari", "region": "بابل", "isDefault": false, "isCustom": false },
+    { "id": "amoli", "name": "آملی", "languageId": "tabari", "region": "آمل", "isDefault": false, "isCustom": false },
+    { "id": "kelarestaqi", "name": "کلارستاقی", "languageId": "tabari", "region": "کلارستاق", "isDefault": false, "isCustom": false },
+    { "id": "tonekaboni", "name": "تنکابنی", "languageId": "tabari", "region": "تنکابن", "isDefault": false, "isCustom": false }
+  ],
+  "defaults": {
+    "languageId": "gilaki",
+    "dialectId": "dohezari",
+    "region": "دوهزار",
+    "status": "draft",
+    "romanStatus": "approximate",
+    "needsReview": ["تلفظ دقیق", "جملهٔ نمونه"]
+  },
+  "notes": [
+    "آوانگاری‌ها تقریبی و از روی نگارش فارسی ساخته شده‌اند؛ تا تأیید گویشور «تقریبی» هستند.",
+    "معنی‌ها از فهرست و اصلاحات خود گویشور ثبت شده‌اند.",
+    "معادل طبری فقط جایی اضافه شده که در ویکی‌واژه/kaikki شاهدی داشته و با برچسب status=reported مشخص است.",
+    "هر مدخل می‌تواند چند معادل گویشی داشته باشد؛ خالی‌بودن این بخش ایراد مدخل نیست."
+  ],
+  "entries": [
+    {
+      "id": "dhz-001",
+      "headword": "شاو",
+      "roman": "šav",
+      "pos": "اسم",
+      "gloss": "شب",
+      "tags": ["زمان"],
+      "note": "آ کوتاه است؛ نه šāv.",
+      "dialectForms": [
+        { "languageId": "tabari", "dialectId": "sari", "form": "شو", "roman": "šu", "status": "reported", "source": "ویکی‌واژه (mzn)" }
+      ]
+    },
+    {
+      "id": "dhz-002",
+      "headword": "تِریک",
+      "roman": "terik",
+      "pos": "صفت",
+      "gloss": "تاریک",
+      "tags": ["ویژگی"]
+    },
+    {
+      "id": "dhz-003",
+      "headword": "گوسِند",
+      "roman": "gusend",
+      "pos": "اسم",
+      "gloss": "گوسفند",
+      "tags": ["دام"],
+      "plural": "گوسِندِشان",
+      "note": "س با کسره است؛ جمع: گوسِندِشان."
+    },
+    {
+      "id": "dhz-004",
+      "headword": "کِلام",
+      "roman": "kelām",
+      "pos": "اسم",
+      "gloss": "طویله",
+      "tags": ["دام", "خانه"],
+      "dialectForms": [
+        { "languageId": "tabari", "dialectId": "sari", "form": "کلم", "roman": "këlëm", "status": "reported", "source": "ویکی‌واژه (mzn)" }
+      ]
+    },
+    {
+      "id": "dhz-005",
+      "headword": "بیشتی",
+      "roman": "bišti",
+      "pos": "اسم",
+      "gloss": "ته‌دیگ",
+      "tags": ["خوراک"]
+    },
+    {
+      "id": "dhz-006",
+      "headword": "فِرازِنده",
+      "roman": "ferāzende",
+      "pos": "صفت",
+      "gloss": "فراوان",
+      "tags": ["مقدار"],
+      "note": "جای تکیه هنوز تأیید نشده؛ فعلاً بدون تکیه ثبت می‌شود."
+    },
+    {
+      "id": "dhz-007",
+      "headword": "اِلاژ دِنیَه",
+      "roman": "elāž denye",
+      "pos": "عبارت",
+      "gloss": "خیلی زیاده",
+      "tags": ["مقدار"]
+    },
+    {
+      "id": "dhz-008",
+      "headword": "دَکِته کار",
+      "roman": "dakete kār",
+      "pos": "عبارت",
+      "gloss": "عمل انجام‌شده",
+      "tags": ["زمان", "گفتار"]
+    },
+    {
+      "id": "dhz-009",
+      "headword": "پیجه",
+      "roman": "pije",
+      "pos": "اسم",
+      "gloss": "علف مناسب برای چریدن",
+      "definition": "علفی که دام مستقیم از روی زمین می‌چرد؛ در برابر «واش» که برای چیدن مناسب است.",
+      "tags": ["دام", "طبیعت"],
+      "note": "با «واش» فرق دارد: پیجه برای چریدن، واش برای چیدن."
+    },
+    {
+      "id": "dhz-010",
+      "headword": "گَل",
+      "roman": "gal",
+      "pos": "اسم",
+      "gloss": "دسته؛ جایی از چیزی که می‌توان با دست گرفت",
+      "tags": ["عمومی"]
+    },
+    {
+      "id": "dhz-011",
+      "headword": "ببیشته",
+      "roman": "bebište",
+      "pos": "صفت",
+      "gloss": "پخته‌شده",
+      "tags": ["خوراک"]
+    },
+    {
+      "id": "dhz-012",
+      "headword": "صِبِی‌سَر",
+      "roman": "sebey-sar",
+      "pos": "اسم",
+      "gloss": "صبح",
+      "tags": ["زمان"],
+      "dialectForms": [
+        { "languageId": "tabari", "dialectId": "sari", "form": "صب", "roman": "seb", "status": "reported", "source": "ویکی‌واژه (mzn)", "note": "واژهٔ سادهٔ طبری برای صبح" }
+      ]
+    },
+    {
+      "id": "dhz-013",
+      "headword": "نِمِی سَر",
+      "roman": "nemi-sar",
+      "pos": "اسم",
+      "gloss": "غروب",
+      "tags": ["زمان"]
+    },
+    {
+      "id": "dhz-014",
+      "headword": "سَفه",
+      "roman": "safe",
+      "pos": "اسم",
+      "gloss": "سبد حصیری بزرگی که به‌صورت کوله در پشت گذاشته می‌شد و بار سنگین حمل می‌کرد",
+      "tags": ["ابزار", "حمل"]
+    },
+    {
+      "id": "dhz-015",
+      "headword": "لَتُرِ",
+      "roman": "latore",
+      "pos": "صفت",
+      "gloss": "بدقواره",
+      "tags": ["ویژگی"]
+    },
+    {
+      "id": "dhz-016",
+      "headword": "وِیلَک",
+      "roman": "vilek",
+      "pos": "فعل",
+      "gloss": "رهایش کن / ولش کن",
+      "tags": ["گفتار"],
+      "note": "مصدر: ویل هَکِردَن؛ امر مفرد: ویل هَکِن؛ امر جمع: ویل هَکِنین.",
+      "verbForms": {
+        "infinitive": "ویل هَکِردَن",
+        "imperative2sg": "ویل هَکِن",
+        "imperative2pl": "ویل هَکِنین"
+      }
+    },
+    {
+      "id": "dhz-017",
+      "headword": "تور",
+      "roman": "tur",
+      "pos": "صفت",
+      "gloss": "دیوانه",
+      "tags": ["ویژگی"]
+    },
+    {
+      "id": "dhz-018",
+      "headword": "اَخلات",
+      "roman": "axlāt",
+      "pos": "اسم",
+      "gloss": "فلفل",
+      "tags": ["خوراک", "طبیعت"]
+    },
+    {
+      "id": "dhz-019",
+      "headword": "چَپِر",
+      "roman": "čapar",
+      "pos": "اسم",
+      "gloss": "حصار",
+      "tags": ["کشاورزی"]
+    },
+    {
+      "id": "dhz-020",
+      "headword": "پارچو",
+      "roman": "pārču",
+      "pos": "اسم",
+      "gloss": "پایهٔ چوبی نگه‌دارندهٔ حصار",
+      "tags": ["کشاورزی", "ابزار"]
+    },
+    {
+      "id": "dhz-021",
+      "headword": "آتِن",
+      "roman": "āten",
+      "pos": "فعل",
+      "gloss": "بافتن",
+      "tags": ["صنعت", "خانه"],
+      "note": "صرف گذشته: باتِم، باتی، باتِ، بباتیم، بباتین، بباتن. منفی: نِباتِم … نِباتن. سؤالی: باتِم؟ … بباتن؟",
+      "verbForms": {
+        "past": ["باتِم", "باتی", "باتِ", "بباتیم", "بباتین", "بباتن"],
+        "negativePast": ["نِباتِم", "نِباتی", "نِباتِ", "نِباتیم", "نِباتین", "نِباتن"],
+        "interrogativePast": ["باتِم؟", "باتی؟", "باتِ؟", "بباتیم؟", "بباتین؟", "بباتن؟"]
+      }
+    },
+    {
+      "id": "dhz-022",
+      "headword": "دَرزِن",
+      "roman": "darzen",
+      "pos": "اسم",
+      "gloss": "سوزن",
+      "tags": ["ابزار", "خانه"]
+    },
+    {
+      "id": "dhz-023",
+      "headword": "کاچ",
+      "roman": "kāč",
+      "pos": "اسم",
+      "gloss": "عصا / چوب‌دستی",
+      "tags": ["ابزار"]
+    },
+    {
+      "id": "dhz-024",
+      "headword": "گَزلیک",
+      "roman": "gazlik",
+      "pos": "اسم",
+      "gloss": "چاقو",
+      "tags": ["ابزار"]
+    },
+    {
+      "id": "dhz-025",
+      "headword": "وَشنا",
+      "roman": "vešnā",
+      "pos": "صفت",
+      "gloss": "گرسنه",
+      "tags": ["حالت"]
+    },
+    {
+      "id": "dhz-026",
+      "headword": "سِردی",
+      "roman": "serdi",
+      "pos": "اسم",
+      "gloss": "نردبان",
+      "tags": ["ابزار", "خانه"]
+    },
+    {
+      "id": "dhz-027",
+      "headword": "دامان",
+      "roman": "dāmān",
+      "pos": "اسم",
+      "gloss": "جنگل",
+      "tags": ["طبیعت"]
+    },
+    {
+      "id": "dhz-028",
+      "headword": "فِ",
+      "roman": "fe",
+      "pos": "اسم",
+      "gloss": "نوعی بیل تماماً چوبی",
+      "tags": ["کشاورزی", "ابزار"]
+    },
+    {
+      "id": "dhz-029",
+      "headword": "کُما",
+      "roman": "komā",
+      "pos": "اسم",
+      "gloss": "نوعی پُتک (چکش چوبی)",
+      "tags": ["ابزار"],
+      "note": "«پوک» غلط تایپی بود؛ درست: پُتک. تقریباً همان «کونِکا».",
+      "needsReview": ["تفاوت دقیق با کونِکا", "جملهٔ نمونه"]
+    },
+    {
+      "id": "dhz-030",
+      "headword": "کونِکا",
+      "roman": "kunekā",
+      "pos": "اسم",
+      "gloss": "نوعی پُتک، نزدیک به کُما",
+      "tags": ["ابزار"],
+      "note": "معنی «پوک» غلط تایپی بود؛ درست: پُتک. با کُما تقریباً یکی است.",
+      "needsReview": ["تفاوت دقیق با کُما", "جملهٔ نمونه"]
+    },
+    {
+      "id": "dhz-031",
+      "headword": "شَمه",
+      "roman": "šame",
+      "pos": "ضمیر",
+      "gloss": "مال شما",
+      "tags": ["ضمیر"],
+      "note": "ضمیر ملکی دوم‌شخص جمع/احترامی.",
+      "examples": [
+        { "textDialect": "این پارچه شمه", "textFa": "این پارچه مال شماست" }
+      ],
+      "dialectForms": [
+        { "languageId": "tabari", "dialectId": "sari", "form": "شمه", "roman": "šeme", "status": "reported", "source": "ویکی‌واژه (mzn)" }
+      ]
+    },
+    {
+      "id": "dhz-032",
+      "headword": "اوشان",
+      "roman": "ušān",
+      "pos": "ضمیر",
+      "gloss": "آنها",
+      "tags": ["ضمیر"]
+    },
+    {
+      "id": "dhz-033",
+      "headword": "ایشان",
+      "roman": "išān",
+      "pos": "ضمیر",
+      "gloss": "اینها / ایشان",
+      "tags": ["ضمیر"],
+      "note": "در فارسی «ایشان» برای احترام به «آنها» هم به کار می‌رود؛ در دوهزاری «اینها» است."
+    },
+    {
+      "id": "dhz-034",
+      "headword": "مِچین",
+      "roman": "mečin",
+      "pos": "اسم",
+      "gloss": "تخم‌مرغی که زیر مرغ می‌گذارند تا به تخم‌گذاری تحریک شود",
+      "tags": ["دام", "خوراک"]
+    },
+    {
+      "id": "dhz-035",
+      "headword": "شَته مِرغانه",
+      "roman": "šate morǧāne",
+      "pos": "اسم",
+      "gloss": "تخم‌مرغ گندیده",
+      "tags": ["خوراک"]
+    },
+    {
+      "id": "dhz-036",
+      "headword": "واش",
+      "roman": "vāš",
+      "pos": "اسم",
+      "gloss": "علف مناسب برای چیدن",
+      "definition": "علفی که برای چیدن و بریدن مناسب است؛ در برابر «پیجه» که برای چریدن است.",
+      "tags": ["دام", "طبیعت"],
+      "note": "با «پیجه» فرق دارد: واش برای چیدن، پیجه برای چریدن.",
+      "dialectForms": [
+        { "languageId": "tabari", "dialectId": "sari", "form": "واش", "roman": "vâš", "status": "reported", "source": "ویکی‌واژه (mzn)" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3917 @@
+{
+ "source": "kaikki.org / en.wiktionary (Wiktextract)",
+ "language": "mzn",
+ "license": "CC BY-SA 3.0",
+ "count": 475,
+ "words": [
+  {
+   "headword": "آبشکه",
+   "roman": "âbeška",
+   "pos": "noun",
+   "glosses": [
+    "window"
+   ]
+  },
+  {
+   "headword": "آغوز",
+   "roman": "âquz",
+   "pos": "noun",
+   "glosses": [
+    "walnut"
+   ]
+  },
+  {
+   "headword": "آل",
+   "roman": "āl",
+   "pos": "noun",
+   "glosses": [
+    "red"
+   ]
+  },
+  {
+   "headword": "آلیش",
+   "roman": "âliš",
+   "pos": "intj",
+   "glosses": [
+    "thanks"
+   ]
+  },
+  {
+   "headword": "ابیا",
+   "roman": "abyâ",
+   "pos": "noun",
+   "glosses": [
+    "woodcock"
+   ]
+  },
+  {
+   "headword": "اجاره",
+   "roman": "ajâre",
+   "pos": "noun",
+   "glosses": [
+    "carrot"
+   ]
+  },
+  {
+   "headword": "اجیک",
+   "roman": "ajik",
+   "pos": "noun",
+   "glosses": [
+    "earthworm"
+   ]
+  },
+  {
+   "headword": "ارزا",
+   "roman": "erzâ",
+   "pos": "adj",
+   "glosses": [
+    "late"
+   ]
+  },
+  {
+   "headword": "ارمنجی",
+   "roman": "armenji",
+   "pos": "noun",
+   "glosses": [
+    "hedgehog"
+   ]
+  },
+  {
+   "headword": "اره",
+   "roman": "are",
+   "pos": "particle",
+   "glosses": [
+    "yes"
+   ]
+  },
+  {
+   "headword": "ازار",
+   "roman": "ezzār",
+   "pos": "noun",
+   "glosses": [
+    "Zelkova carpinifolia"
+   ]
+  },
+  {
+   "headword": "ازال",
+   "roman": "ezâl",
+   "pos": "noun",
+   "glosses": [
+    "plow"
+   ]
+  },
+  {
+   "headword": "اسا",
+   "roman": "esâ",
+   "pos": "adv",
+   "glosses": [
+    "now"
+   ]
+  },
+  {
+   "headword": "اسا",
+   "roman": "assâ",
+   "pos": "noun",
+   "glosses": [
+    "sorrel (plant)"
+   ]
+  },
+  {
+   "headword": "اسپه",
+   "roman": "espē",
+   "pos": "noun",
+   "glosses": [
+    "white"
+   ]
+  },
+  {
+   "headword": "اش",
+   "roman": "aš",
+   "pos": "noun",
+   "glosses": [
+    "bear"
+   ]
+  },
+  {
+   "headword": "اشتلم",
+   "roman": "eštelem",
+   "pos": "noun",
+   "glosses": [
+    "pitchfork"
+   ]
+  },
+  {
+   "headword": "اشکاری",
+   "roman": "ıškāri",
+   "pos": "noun",
+   "glosses": [
+    "deer"
+   ]
+  },
+  {
+   "headword": "اشکر",
+   "roman": "ešker",
+   "pos": "noun",
+   "glosses": [
+    "brushwood"
+   ]
+  },
+  {
+   "headword": "اشکل",
+   "roman": "eškel",
+   "pos": "noun",
+   "glosses": [
+    "thigh",
+    "poplit, popliteal fossa",
+    "thighbone"
+   ]
+  },
+  {
+   "headword": "اله",
+   "roman": "alle",
+   "pos": "noun",
+   "glosses": [
+    "eagle"
+   ]
+  },
+  {
+   "headword": "اما",
+   "roman": "emâ",
+   "pos": "pron",
+   "glosses": [
+    "we"
+   ]
+  },
+  {
+   "headword": "امه",
+   "roman": "ame",
+   "pos": "det",
+   "glosses": [
+    "our"
+   ]
+  },
+  {
+   "headword": "انگتن",
+   "roman": "engetan",
+   "pos": "verb",
+   "glosses": [
+    "to throw",
+    "to drop"
+   ]
+  },
+  {
+   "headword": "انگیس",
+   "roman": "angis",
+   "pos": "noun",
+   "glosses": [
+    "finger"
+   ]
+  },
+  {
+   "headword": "او",
+   "roman": "ow",
+   "pos": "noun",
+   "glosses": [
+    "water"
+   ]
+  },
+  {
+   "headword": "اوجا",
+   "roman": "ujâ",
+   "pos": "noun",
+   "glosses": [
+    "elm tree"
+   ]
+  },
+  {
+   "headword": "اوهایو",
+   "roman": null,
+   "pos": "name",
+   "glosses": [
+    "Ohio (a state of the United States)"
+   ]
+  },
+  {
+   "headword": "اهل",
+   "roman": "ahel",
+   "pos": "noun",
+   "glosses": [
+    "golden oriole"
+   ]
+  },
+  {
+   "headword": "ایسا",
+   "roman": "isâ",
+   "pos": "adv",
+   "glosses": [
+    "now"
+   ]
+  },
+  {
+   "headword": "اینجه",
+   "roman": "inje",
+   "pos": "adv",
+   "glosses": [
+    "here"
+   ]
+  },
+  {
+   "headword": "ایوم",
+   "roman": "ayyom",
+   "pos": "noun",
+   "glosses": [
+    "era, epoch"
+   ]
+  },
+  {
+   "headword": "ئیران",
+   "roman": null,
+   "pos": "name",
+   "glosses": [
+    "Iran (a country in West Asia)"
+   ]
+  },
+  {
+   "headword": "بائوتن",
+   "roman": "bā'uten",
+   "pos": "verb",
+   "glosses": [
+    "to say"
+   ]
+  },
+  {
+   "headword": "باکله",
+   "roman": "bâkele",
+   "pos": "noun",
+   "glosses": [
+    "broad bean"
+   ]
+  },
+  {
+   "headword": "بال",
+   "roman": "bâl",
+   "pos": "noun",
+   "glosses": [
+    "hand",
+    "wing"
+   ]
+  },
+  {
+   "headword": "بامشی",
+   "roman": "bâmši",
+   "pos": "noun",
+   "glosses": [
+    "cat"
+   ]
+  },
+  {
+   "headword": "بئیتن",
+   "roman": "ba'iten",
+   "pos": "verb",
+   "glosses": [
+    "to grab",
+    "to grip",
+    "to take",
+    "to get",
+    "to catch",
+    "to hold",
+    "to seize",
+    "to receive"
+   ]
+  },
+  {
+   "headword": "بئی‌ین",
+   "roman": "ba'iyen",
+   "pos": "verb",
+   "glosses": [
+    "to become",
+    "to happen"
+   ]
+  },
+  {
+   "headword": "ببا",
+   "roman": "babâ",
+   "pos": "noun",
+   "glosses": [
+    "dad, daddy, father"
+   ]
+  },
+  {
+   "headword": "بپتن",
+   "roman": "bapeten",
+   "pos": "verb",
+   "glosses": [
+    "cooking"
+   ]
+  },
+  {
+   "headword": "بپرستن",
+   "roman": "bapperesten",
+   "pos": "verb",
+   "glosses": [
+    "to jump"
+   ]
+  },
+  {
+   "headword": "بپلاستن",
+   "roman": "beplāsten",
+   "pos": "verb",
+   "glosses": [
+    "to wither"
+   ]
+  },
+  {
+   "headword": "بپیستن",
+   "roman": "bapisten",
+   "pos": "verb",
+   "glosses": [
+    "to rot, decay; to decompose",
+    "to moulder, putrefy",
+    "to corrode, rust"
+   ]
+  },
+  {
+   "headword": "بتاشی‌ین",
+   "roman": "bepāšiyen",
+   "pos": "verb",
+   "glosses": [
+    "to carve (transitive)",
+    "to cut (woods)"
+   ]
+  },
+  {
+   "headword": "بتتن",
+   "roman": "bateten",
+   "pos": "verb",
+   "glosses": [
+    "to run"
+   ]
+  },
+  {
+   "headword": "بتجستن",
+   "roman": "batejesten",
+   "pos": "verb",
+   "glosses": [
+    "to run (transitive)",
+    "to try"
+   ]
+  },
+  {
+   "headword": "بتر",
+   "roman": "better",
+   "pos": "adj",
+   "glosses": [
+    "better"
+   ]
+  },
+  {
+   "headword": "بترسی‌ین",
+   "roman": "batersiyen",
+   "pos": "verb",
+   "glosses": [
+    "to fraid"
+   ]
+  },
+  {
+   "headword": "بترکستن",
+   "roman": "baterkesten",
+   "pos": "verb",
+   "glosses": [
+    "to explode (intransitive)"
+   ]
+  },
+  {
+   "headword": "بترکنی‌ین",
+   "roman": "baterkeniyen",
+   "pos": "verb",
+   "glosses": [
+    "to explode"
+   ]
+  },
+  {
+   "headword": "بجوستن",
+   "roman": "bajosten",
+   "pos": "verb",
+   "glosses": [
+    "to chew; to gnaw"
+   ]
+  },
+  {
+   "headword": "بچا",
+   "roman": "bečâ",
+   "pos": "adj",
+   "glosses": [
+    "cold"
+   ]
+  },
+  {
+   "headword": "بچائن",
+   "roman": "bečā'en",
+   "pos": "verb",
+   "glosses": [
+    "to cold, caught cold"
+   ]
+  },
+  {
+   "headword": "بچاپستن",
+   "roman": "bečāpesten",
+   "pos": "verb",
+   "glosses": [
+    "to plunder"
+   ]
+  },
+  {
+   "headword": "بچرستن",
+   "roman": "bačeresten",
+   "pos": "verb",
+   "glosses": [
+    "to graze"
+   ]
+  },
+  {
+   "headword": "بچسی‌ین",
+   "roman": "bačesiyen",
+   "pos": "verb",
+   "glosses": [
+    "to fart"
+   ]
+  },
+  {
+   "headword": "بچفستن",
+   "roman": "bačefesten",
+   "pos": "verb",
+   "glosses": [
+    "to suck"
+   ]
+  },
+  {
+   "headword": "بچی‌ین",
+   "roman": "bačiyen",
+   "pos": "verb",
+   "glosses": [
+    "to gather"
+   ]
+  },
+  {
+   "headword": "بخاتن",
+   "roman": "baxāten",
+   "pos": "verb",
+   "glosses": [
+    "to sleep"
+   ]
+  },
+  {
+   "headword": "بخاستن",
+   "roman": null,
+   "pos": "verb",
+   "glosses": [
+    "to want, to intend (both of nouns and verbs)",
+    "to ask; to request"
+   ]
+  },
+  {
+   "headword": "بختن",
+   "roman": "baxeten",
+   "pos": "verb",
+   "glosses": [
+    "alternative form of بخاتن (baxāten)"
+   ]
+  },
+  {
+   "headword": "بخردن",
+   "roman": null,
+   "pos": "verb",
+   "glosses": [
+    "to eat",
+    "to drink",
+    "to run into, collide with"
+   ]
+  },
+  {
+   "headword": "بخریئن",
+   "roman": "baxri'en",
+   "pos": "verb",
+   "glosses": [
+    "to buy"
+   ]
+  },
+  {
+   "headword": "بخوندستن",
+   "roman": "baxundesten",
+   "pos": "verb",
+   "glosses": [
+    "to read",
+    "to sing"
+   ]
+  },
+  {
+   "headword": "بداشتن",
+   "roman": "bedāšten",
+   "pos": "verb",
+   "glosses": [
+    "to have; to possess, to own"
+   ]
+  },
+  {
+   "headword": "بدزی‌ین",
+   "roman": "badezziyen",
+   "pos": "verb",
+   "glosses": [
+    "to still"
+   ]
+  },
+  {
+   "headword": "بدوتن",
+   "roman": "baduten",
+   "pos": "verb",
+   "glosses": [
+    "to sew"
+   ]
+  },
+  {
+   "headword": "بدوشتن",
+   "roman": "badušten",
+   "pos": "verb",
+   "glosses": [
+    "to milk"
+   ]
+  },
+  {
+   "headword": "بدی‌ین",
+   "roman": "badiyen",
+   "pos": "verb",
+   "glosses": [
+    "to see"
+   ]
+  },
+  {
+   "headword": "برار",
+   "roman": "brâr",
+   "pos": "noun",
+   "glosses": [
+    "brother"
+   ]
+  },
+  {
+   "headword": "براز",
+   "roman": "berâz",
+   "pos": "noun",
+   "glosses": [
+    "boar"
+   ]
+  },
+  {
+   "headword": "برسندی‌ین",
+   "roman": "baresendiyen",
+   "pos": "verb",
+   "glosses": [
+    "to send"
+   ]
+  },
+  {
+   "headword": "برسی‌ین",
+   "roman": "baresiyen",
+   "pos": "verb",
+   "glosses": [
+    "to arrive, to reach"
+   ]
+  },
+  {
+   "headword": "برکسن",
+   "roman": "barekessen",
+   "pos": "verb",
+   "glosses": [
+    "to scratch"
+   ]
+  },
+  {
+   "headword": "برم",
+   "roman": "barem",
+   "pos": "noun",
+   "glosses": [
+    "flag"
+   ]
+  },
+  {
+   "headword": "برمستن",
+   "roman": "baremesten",
+   "pos": "verb",
+   "glosses": [
+    "to run wild"
+   ]
+  },
+  {
+   "headword": "برمه",
+   "roman": "berme",
+   "pos": "noun",
+   "glosses": [
+    "cry"
+   ]
+  },
+  {
+   "headword": "بروتن",
+   "roman": "baruten",
+   "pos": "verb",
+   "glosses": [
+    "to sell"
+   ]
+  },
+  {
+   "headword": "بروشتن",
+   "roman": "barüšten",
+   "pos": "verb",
+   "glosses": [
+    "to hit"
+   ]
+  },
+  {
+   "headword": "بری‌ین",
+   "roman": "bariyen",
+   "pos": "verb",
+   "glosses": [
+    "to shit"
+   ]
+  },
+  {
+   "headword": "بز",
+   "roman": "bez",
+   "pos": "noun",
+   "glosses": [
+    "goat"
+   ]
+  },
+  {
+   "headword": "بزوئن",
+   "roman": "bazu'en",
+   "pos": "verb",
+   "glosses": [
+    "to beat, hit, strike",
+    "to play",
+    "to bite",
+    "A productive light verb that derives verbs from nouns and adjectives."
+   ]
+  },
+  {
+   "headword": "بساتن",
+   "roman": "besāten",
+   "pos": "verb",
+   "glosses": [
+    "to build"
+   ]
+  },
+  {
+   "headword": "بسانیئن",
+   "roman": "bosāni'en",
+   "pos": "verb",
+   "glosses": [
+    "to tear, rend"
+   ]
+  },
+  {
+   "headword": "بسروستن",
+   "roman": "basrosten",
+   "pos": "verb",
+   "glosses": [
+    "to babbling"
+   ]
+  },
+  {
+   "headword": "بسوتن",
+   "roman": "basuten",
+   "pos": "verb",
+   "glosses": [
+    "to burn, to be burnt"
+   ]
+  },
+  {
+   "headword": "بسوجنی‌ین",
+   "roman": "basujeniyen",
+   "pos": "verb",
+   "glosses": [
+    "to burn, to be burnt"
+   ]
+  },
+  {
+   "headword": "بشائن",
+   "roman": "bošā'en",
+   "pos": "verb",
+   "glosses": [
+    "to open"
+   ]
+  },
+  {
+   "headword": "بشتن",
+   "roman": "bešten",
+   "pos": "verb",
+   "glosses": [
+    "to put"
+   ]
+  },
+  {
+   "headword": "بشستن",
+   "roman": "bašesten",
+   "pos": "verb",
+   "glosses": [
+    "to wash"
+   ]
+  },
+  {
+   "headword": "بشکستن",
+   "roman": "beškesten",
+   "pos": "verb",
+   "glosses": [
+    "to break (intransitive)"
+   ]
+  },
+  {
+   "headword": "بشکنی‌ین",
+   "roman": "beškeniyen",
+   "pos": "verb",
+   "glosses": [
+    "to break (transitive)"
+   ]
+  },
+  {
+   "headword": "بشکوفتن",
+   "roman": "beškofesten",
+   "pos": "verb",
+   "glosses": [
+    "to flourish"
+   ]
+  },
+  {
+   "headword": "بشلفسن",
+   "roman": "bašelfessen",
+   "pos": "verb",
+   "glosses": [
+    "to sway, swing"
+   ]
+  },
+  {
+   "headword": "بشناستن",
+   "roman": "bešnāsten",
+   "pos": "verb",
+   "glosses": [
+    "to hear"
+   ]
+  },
+  {
+   "headword": "بشناسیئن",
+   "roman": "bešnâsi'en",
+   "pos": "verb",
+   "glosses": [
+    "to know, to be acquainted with",
+    "recognize"
+   ]
+  },
+  {
+   "headword": "بشناسی‌ین",
+   "roman": "bešnāsiyen",
+   "pos": "verb",
+   "glosses": [
+    "to know, to be acquainted with",
+    "to acknowledge",
+    "to discern, to distinguish",
+    "to inform, to make known, to define, to describe",
+    "to recognize"
+   ]
+  },
+  {
+   "headword": "بشنی‌ین",
+   "roman": "bašniyen",
+   "pos": "verb",
+   "glosses": [
+    "to pour; to spill; to sprinkle (transitive)",
+    "to spawn (eggs)",
+    "to spill; to scatter",
+    "to fall upon"
+   ]
+  },
+  {
+   "headword": "بفهمستن",
+   "roman": "bafehmesten",
+   "pos": "verb",
+   "glosses": [
+    "to understand"
+   ]
+  },
+  {
+   "headword": "بکارستن",
+   "roman": "bekāresten",
+   "pos": "verb",
+   "glosses": [
+    "to plant; to grow"
+   ]
+  },
+  {
+   "headword": "بکشی‌ین",
+   "roman": "bakšiyen",
+   "pos": "verb",
+   "glosses": [
+    "to pull, to drag",
+    "to weigh"
+   ]
+  },
+  {
+   "headword": "بکلستن",
+   "roman": "baklesten",
+   "pos": "verb",
+   "glosses": [
+    "to pour; to spill; to sprinkle (intransitive)"
+   ]
+  },
+  {
+   "headword": "بکندستن",
+   "roman": "bakendesten",
+   "pos": "verb",
+   "glosses": [
+    "to dig",
+    "to tear off",
+    "to pluck"
+   ]
+  },
+  {
+   "headword": "بکوبستن",
+   "roman": "bakubesten",
+   "pos": "verb",
+   "glosses": [
+    "to beat, to pound, to thrash",
+    "to hammer",
+    "to stamp"
+   ]
+  },
+  {
+   "headword": "بکوشتن",
+   "roman": null,
+   "pos": "verb",
+   "glosses": [
+    "to kill"
+   ]
+  },
+  {
+   "headword": "بگائستن",
+   "roman": "begā'esten",
+   "pos": "verb",
+   "glosses": [
+    "to fuck"
+   ]
+  },
+  {
+   "headword": "بگائن",
+   "roman": "begā'en",
+   "pos": "verb",
+   "glosses": [
+    "to fuck"
+   ]
+  },
+  {
+   "headword": "بگردستن",
+   "roman": "bagerdesten",
+   "pos": "verb",
+   "glosses": [
+    "to search"
+   ]
+  },
+  {
+   "headword": "بلرزستن",
+   "roman": "balerzesten",
+   "pos": "verb",
+   "glosses": [
+    "to shiver, to shudder; to shake, to tremble"
+   ]
+  },
+  {
+   "headword": "بلسک",
+   "roman": "blesk",
+   "pos": "noun",
+   "glosses": [
+    "skewer"
+   ]
+  },
+  {
+   "headword": "بلفستن",
+   "roman": "balefesten",
+   "pos": "verb",
+   "glosses": [
+    "to lick"
+   ]
+  },
+  {
+   "headword": "بلیک",
+   "roman": "belik",
+   "pos": "noun",
+   "glosses": [
+    "flock (of sheep)"
+   ]
+  },
+  {
+   "headword": "بمالستن",
+   "roman": "bemālesten",
+   "pos": "verb",
+   "glosses": [
+    "to rub"
+   ]
+  },
+  {
+   "headword": "بمردن",
+   "roman": "bamerden",
+   "pos": "verb",
+   "glosses": [
+    "to die"
+   ]
+  },
+  {
+   "headword": "بموئن",
+   "roman": "bemu'en",
+   "pos": "verb",
+   "glosses": [
+    "to come, to arrive",
+    "to become"
+   ]
+  },
+  {
+   "headword": "بموندستن",
+   "roman": "bamundesten",
+   "pos": "verb",
+   "glosses": [
+    "to stay"
+   ]
+  },
+  {
+   "headword": "بنشائن",
+   "roman": "benešā'en",
+   "pos": "verb",
+   "glosses": [
+    "to transplant"
+   ]
+  },
+  {
+   "headword": "بنگیتن",
+   "roman": "bangitan",
+   "pos": "verb",
+   "glosses": [
+    "to pick up; pick off"
+   ]
+  },
+  {
+   "headword": "بنمستن",
+   "roman": "banemesten",
+   "pos": "verb",
+   "glosses": [
+    "to suppose"
+   ]
+  },
+  {
+   "headword": "بنوشتن",
+   "roman": "banvešten",
+   "pos": "verb",
+   "glosses": [
+    "alternative form of بنویشتن (banvıšten)"
+   ]
+  },
+  {
+   "headword": "بنویشتن",
+   "roman": "banvıšten",
+   "pos": "verb",
+   "glosses": [
+    "to write"
+   ]
+  },
+  {
+   "headword": "بنه",
+   "roman": "bëne",
+   "pos": "noun",
+   "glosses": [
+    "ground, soil, land"
+   ]
+  },
+  {
+   "headword": "بوارستن",
+   "roman": "bevāresten",
+   "pos": "verb",
+   "glosses": [
+    "to rain"
+   ]
+  },
+  {
+   "headword": "بوتن",
+   "roman": "boten",
+   "pos": "verb",
+   "glosses": [
+    "to weed",
+    "to take off, to doff",
+    "to dig, to grave"
+   ]
+  },
+  {
+   "headword": "بوردن",
+   "roman": "burden",
+   "pos": "verb",
+   "glosses": [
+    "to go"
+   ]
+  },
+  {
+   "headword": "بوردن",
+   "roman": "baverden",
+   "pos": "verb",
+   "glosses": [
+    "to win",
+    "to take"
+   ]
+  },
+  {
+   "headword": "بوریشتن",
+   "roman": "bavrišten",
+   "pos": "verb",
+   "glosses": [
+    "to fry"
+   ]
+  },
+  {
+   "headword": "بوستن",
+   "roman": "bavesten",
+   "pos": "verb",
+   "glosses": [
+    "to inclination",
+    "to want"
+   ]
+  },
+  {
+   "headword": "بوستن",
+   "roman": "bosten",
+   "pos": "verb",
+   "glosses": [
+    "to snap, break, tear"
+   ]
+  },
+  {
+   "headword": "بیاردن",
+   "roman": "biyārden",
+   "pos": "verb",
+   "glosses": [
+    "to bring"
+   ]
+  },
+  {
+   "headword": "بیتن",
+   "roman": "bayten",
+   "pos": "verb",
+   "glosses": [
+    "alternative form of بئیتن (ba'iten)"
+   ]
+  },
+  {
+   "headword": "بین",
+   "roman": "bayyen",
+   "pos": "verb",
+   "glosses": [
+    "to become",
+    "to happen"
+   ]
+  },
+  {
+   "headword": "بینج",
+   "roman": "binj",
+   "pos": "noun",
+   "glosses": [
+    "rice"
+   ]
+  },
+  {
+   "headword": "بینگوم",
+   "roman": "bingum",
+   "pos": "noun",
+   "glosses": [
+    "eggplant"
+   ]
+  },
+  {
+   "headword": "بی‌یشتن",
+   "roman": "biyešten",
+   "pos": "verb",
+   "glosses": [
+    "to put",
+    "to let, to permit, to allow",
+    "to relinquish, to set aside, to leave aside, to leave"
+   ]
+  },
+  {
+   "headword": "بی‌ین",
+   "roman": "biyen",
+   "pos": "verb",
+   "glosses": [
+    "to be",
+    "to exist"
+   ]
+  },
+  {
+   "headword": "پاپلی",
+   "roman": "pāpıli",
+   "pos": "noun",
+   "glosses": [
+    "butterfly"
+   ]
+  },
+  {
+   "headword": "پاشا",
+   "roman": "Pâšâ",
+   "pos": "name",
+   "glosses": [
+    "a male given name"
+   ]
+  },
+  {
+   "headword": "پت",
+   "roman": "pet",
+   "pos": "noun",
+   "glosses": [
+    "shrimp"
+   ]
+  },
+  {
+   "headword": "پتو",
+   "roman": "pato",
+   "pos": "noun",
+   "glosses": [
+    "hot water"
+   ]
+  },
+  {
+   "headword": "پتوش",
+   "roman": "patuš",
+   "pos": "adj",
+   "glosses": [
+    "hot"
+   ]
+  },
+  {
+   "headword": "پچوک",
+   "roman": "pıĉuk",
+   "pos": "adj",
+   "glosses": [
+    "small"
+   ]
+  },
+  {
+   "headword": "پچیک",
+   "roman": "pıĉik",
+   "pos": "adj",
+   "glosses": [
+    "small"
+   ]
+  },
+  {
+   "headword": "پرلا",
+   "roman": "perelâ",
+   "pos": "noun",
+   "glosses": [
+    "coot"
+   ]
+  },
+  {
+   "headword": "پلا",
+   "roman": "pelā",
+   "pos": "noun",
+   "glosses": [
+    "cooked rice; pilau, pilaf"
+   ]
+  },
+  {
+   "headword": "پلت",
+   "roman": "pelet",
+   "pos": "noun",
+   "glosses": [
+    "maple"
+   ]
+  },
+  {
+   "headword": "پمت",
+   "roman": "pemet",
+   "pos": "adj",
+   "glosses": [
+    "dressed, clothed"
+   ]
+  },
+  {
+   "headword": "پمه",
+   "roman": "pamme",
+   "pos": "noun",
+   "glosses": [
+    "cotton"
+   ]
+  },
+  {
+   "headword": "پنج",
+   "roman": "panj",
+   "pos": "num",
+   "glosses": [
+    "five"
+   ]
+  },
+  {
+   "headword": "تاشه",
+   "roman": "tâše",
+   "pos": "noun",
+   "glosses": [
+    "hatchet"
+   ]
+  },
+  {
+   "headword": "تالم",
+   "roman": "tâlem",
+   "pos": "adj",
+   "glosses": [
+    "spoiled (of food)"
+   ]
+  },
+  {
+   "headword": "تئن",
+   "roman": "te'en",
+   "pos": "noun",
+   "glosses": [
+    "pan, frying pan"
+   ]
+  },
+  {
+   "headword": "ترازی",
+   "roman": "tarâzi",
+   "pos": "noun",
+   "glosses": [
+    "balance (weighing scale)"
+   ]
+  },
+  {
+   "headword": "ترم",
+   "roman": "terem",
+   "pos": "noun",
+   "glosses": [
+    "nepeta"
+   ]
+  },
+  {
+   "headword": "تروک",
+   "roman": "teruk",
+   "pos": "noun",
+   "glosses": [
+    "breath"
+   ]
+  },
+  {
+   "headword": "تسکا",
+   "roman": "tëskâ",
+   "pos": "noun",
+   "glosses": [
+    "alder tree"
+   ]
+  },
+  {
+   "headword": "تش",
+   "roman": "taš",
+   "pos": "noun",
+   "glosses": [
+    "fire"
+   ]
+  },
+  {
+   "headword": "تشی",
+   "roman": "taši",
+   "pos": "noun",
+   "glosses": [
+    "porcupine"
+   ]
+  },
+  {
+   "headword": "تلا",
+   "roman": "talâ",
+   "pos": "noun",
+   "glosses": [
+    "rooster"
+   ]
+  },
+  {
+   "headword": "تلاجی",
+   "roman": "telâji",
+   "pos": "noun",
+   "glosses": [
+    "roach (Rutilus rutilus)",
+    "trout"
+   ]
+  },
+  {
+   "headword": "تلار",
+   "roman": "telâr",
+   "pos": "noun",
+   "glosses": [
+    "A specific type of barn with two floors where the second floor is used for storing dried fodder"
+   ]
+  },
+  {
+   "headword": "تلم",
+   "roman": "telem",
+   "pos": "noun",
+   "glosses": [
+    "heifer"
+   ]
+  },
+  {
+   "headword": "تلم",
+   "roman": "tëlëm",
+   "pos": "noun",
+   "glosses": [
+    "cylindrical wooden churn"
+   ]
+  },
+  {
+   "headword": "تلی",
+   "roman": "Tali",
+   "pos": "noun",
+   "glosses": [
+    "thorn (of plants)"
+   ]
+  },
+  {
+   "headword": "تمن",
+   "roman": "temen",
+   "pos": "noun",
+   "glosses": [
+    "time"
+   ]
+  },
+  {
+   "headword": "تور",
+   "roman": "tur",
+   "pos": "noun",
+   "glosses": [
+    "axe"
+   ]
+  },
+  {
+   "headword": "توسکا",
+   "roman": "tuskâ",
+   "pos": "noun",
+   "glosses": [
+    "alder tree"
+   ]
+  },
+  {
+   "headword": "توم",
+   "roman": "tom",
+   "pos": "adj",
+   "glosses": [
+    "completed, finished, done"
+   ]
+  },
+  {
+   "headword": "توم",
+   "roman": "tüm",
+   "pos": "noun",
+   "glosses": [
+    "time"
+   ]
+  },
+  {
+   "headword": "ته",
+   "roman": "te",
+   "pos": "det",
+   "glosses": [
+    "your"
+   ]
+  },
+  {
+   "headword": "تیسا",
+   "roman": "tisâ",
+   "pos": "adj",
+   "glosses": [
+    "empty"
+   ]
+  },
+  {
+   "headword": "تیل",
+   "roman": "til",
+   "pos": "noun",
+   "glosses": [
+    "mud"
+   ]
+  },
+  {
+   "headword": "جش",
+   "roman": "jaš",
+   "pos": "noun",
+   "glosses": [
+    "filth",
+    "trash"
+   ]
+  },
+  {
+   "headword": "جمنر",
+   "roman": "jemenner",
+   "pos": "adj",
+   "glosses": [
+    "early"
+   ]
+  },
+  {
+   "headword": "جمه",
+   "roman": "jeme",
+   "pos": "noun",
+   "glosses": [
+    "clothing"
+   ]
+  },
+  {
+   "headword": "جندم",
+   "roman": "jandem",
+   "pos": "noun",
+   "glosses": [
+    "hell"
+   ]
+  },
+  {
+   "headword": "جنگره",
+   "roman": "jangere",
+   "pos": "noun",
+   "glosses": [
+    "small fight",
+    "argument"
+   ]
+  },
+  {
+   "headword": "جنگره",
+   "roman": "jengere",
+   "pos": "noun",
+   "glosses": [
+    "an uncut piece of timber",
+    "a deformed wood plank"
+   ]
+  },
+  {
+   "headword": "جول",
+   "roman": "jul",
+   "pos": "noun",
+   "glosses": [
+    "kite"
+   ]
+  },
+  {
+   "headword": "جوله",
+   "roman": "jula",
+   "pos": "noun",
+   "glosses": [
+    "a copper jug"
+   ]
+  },
+  {
+   "headword": "چاب",
+   "roman": "čâb",
+   "pos": "noun",
+   "glosses": [
+    "lie",
+    "trick, ruse"
+   ]
+  },
+  {
+   "headword": "چاب زن",
+   "roman": "čâb zan",
+   "pos": "noun",
+   "glosses": [
+    "liar",
+    "sly"
+   ]
+  },
+  {
+   "headword": "چار",
+   "roman": "čār",
+   "pos": "num",
+   "glosses": [
+    "four"
+   ]
+  },
+  {
+   "headword": "چاشت",
+   "roman": "čâšt",
+   "pos": "noun",
+   "glosses": [
+    "lunch"
+   ]
+  },
+  {
+   "headword": "چرنل",
+   "roman": "černel",
+   "pos": "noun",
+   "glosses": [
+    "ink"
+   ]
+  },
+  {
+   "headword": "چکه",
+   "roman": "čakke",
+   "pos": "noun",
+   "glosses": [
+    "clap"
+   ]
+  },
+  {
+   "headword": "چم",
+   "roman": "čam",
+   "pos": "noun",
+   "glosses": [
+    "mood"
+   ]
+  },
+  {
+   "headword": "چمر",
+   "roman": "čemer",
+   "pos": "noun",
+   "glosses": [
+    "a humming sound"
+   ]
+  },
+  {
+   "headword": "چنگال",
+   "roman": "lave",
+   "pos": "noun",
+   "glosses": [
+    "beet"
+   ]
+  },
+  {
+   "headword": "چنگل",
+   "roman": "čangel",
+   "pos": "noun",
+   "glosses": [
+    "beet"
+   ]
+  },
+  {
+   "headword": "چینکا",
+   "roman": "činekâ",
+   "pos": "noun",
+   "glosses": [
+    "chick"
+   ]
+  },
+  {
+   "headword": "خاخر",
+   "roman": "xâxer",
+   "pos": "noun",
+   "glosses": [
+    "sister"
+   ]
+  },
+  {
+   "headword": "خار",
+   "roman": "xâr",
+   "pos": "adj",
+   "glosses": [
+    "well"
+   ]
+  },
+  {
+   "headword": "خارشید",
+   "roman": "xâršid",
+   "pos": "noun",
+   "glosses": [
+    "sun"
+   ]
+  },
+  {
+   "headword": "خری",
+   "roman": "xeri",
+   "pos": "noun",
+   "glosses": [
+    "brown"
+   ]
+  },
+  {
+   "headword": "خله",
+   "roman": "xale",
+   "pos": "adv",
+   "glosses": [
+    "very"
+   ]
+  },
+  {
+   "headword": "خنابدون",
+   "roman": "xenābıdun",
+   "pos": "intj",
+   "glosses": [
+    "thanks"
+   ]
+  },
+  {
+   "headword": "خنه",
+   "roman": "xëne",
+   "pos": "noun",
+   "glosses": [
+    "house",
+    "room"
+   ]
+  },
+  {
+   "headword": "خنه",
+   "roman": "xanna",
+   "pos": "noun",
+   "glosses": [
+    "laugh"
+   ]
+  },
+  {
+   "headword": "خو",
+   "roman": "xô",
+   "pos": "noun",
+   "glosses": [
+    "sleep"
+   ]
+  },
+  {
+   "headword": "خوتکا",
+   "roman": "xutkâ",
+   "pos": "noun",
+   "glosses": [
+    "teal"
+   ]
+  },
+  {
+   "headword": "خی",
+   "roman": "xi",
+   "pos": "noun",
+   "glosses": [
+    "pig"
+   ]
+  },
+  {
+   "headword": "دار",
+   "roman": "dâr",
+   "pos": "noun",
+   "glosses": [
+    "tree"
+   ]
+  },
+  {
+   "headword": "دارسنیئن",
+   "roman": "dārseni'en",
+   "pos": "verb",
+   "glosses": [
+    "to stare, gaze"
+   ]
+  },
+  {
+   "headword": "داز",
+   "roman": "dâz",
+   "pos": "noun",
+   "glosses": [
+    "sickle"
+   ]
+  },
+  {
+   "headword": "داشتن",
+   "roman": "dāšten",
+   "pos": "verb",
+   "glosses": [
+    "to have; to possess, to own"
+   ]
+  },
+  {
+   "headword": "دئیتن",
+   "roman": "da'iten",
+   "pos": "verb",
+   "glosses": [
+    "to rain"
+   ]
+  },
+  {
+   "headword": "دئی‌ین",
+   "roman": "da'iyen",
+   "pos": "verb",
+   "glosses": [
+    "to be"
+   ]
+  },
+  {
+   "headword": "دپاشی‌ین",
+   "roman": "dapašiyen",
+   "pos": "verb",
+   "glosses": [
+    "to spraying, splashing, scattering"
+   ]
+  },
+  {
+   "headword": "دپلتن",
+   "roman": "dapleten",
+   "pos": "verb",
+   "glosses": [
+    "to twist, entwine",
+    "to overwhelm"
+   ]
+  },
+  {
+   "headword": "دپلغیدن",
+   "roman": "dapelqiden",
+   "pos": "verb",
+   "glosses": [
+    "to mire, bemire",
+    "to mixing"
+   ]
+  },
+  {
+   "headword": "دپلقستن",
+   "roman": "dapleqesten",
+   "pos": "verb",
+   "glosses": [
+    "to sinking"
+   ]
+  },
+  {
+   "headword": "دپنوسن",
+   "roman": "dapennoosen",
+   "pos": "verb",
+   "glosses": [
+    "to amass"
+   ]
+  },
+  {
+   "headword": "دپوسنی‌ین",
+   "roman": "dapuseniyen",
+   "pos": "verb",
+   "glosses": [
+    "to decomposing"
+   ]
+  },
+  {
+   "headword": "دپوشتن",
+   "roman": "dapušten",
+   "pos": "verb",
+   "glosses": [
+    "to wear, to put on, to dress"
+   ]
+  },
+  {
+   "headword": "دپوشنی‌ین",
+   "roman": "dapušeniyen",
+   "pos": "verb",
+   "glosses": [
+    "to hide",
+    "To cover"
+   ]
+  },
+  {
+   "headword": "دپوشی‌ین",
+   "roman": "dapušiyen",
+   "pos": "verb",
+   "glosses": [
+    "to wear, to put on, to dress"
+   ]
+  },
+  {
+   "headword": "دپیتن",
+   "roman": "dapiten",
+   "pos": "verb",
+   "glosses": [
+    "to twist, wrapping"
+   ]
+  },
+  {
+   "headword": "دتر",
+   "roman": "dëter",
+   "pos": "noun",
+   "glosses": [
+    "daughter"
+   ]
+  },
+  {
+   "headword": "دجردستن",
+   "roman": "dajerdesten",
+   "pos": "verb",
+   "glosses": [
+    "to drip"
+   ]
+  },
+  {
+   "headword": "دچکلستن",
+   "roman": "dačkelesten",
+   "pos": "verb",
+   "glosses": [
+    "to mass movement",
+    "to unbraid",
+    "to besiege"
+   ]
+  },
+  {
+   "headword": "دچی‌ین",
+   "roman": "dačiyen",
+   "pos": "verb",
+   "glosses": [
+    "to edit",
+    "to arranging, to organizing"
+   ]
+  },
+  {
+   "headword": "دخاسنی‌ین",
+   "roman": "daxāseniyen",
+   "pos": "verb",
+   "glosses": [
+    "to laying down",
+    "to pin"
+   ]
+  },
+  {
+   "headword": "دختن",
+   "roman": "daxeten",
+   "pos": "verb",
+   "glosses": [
+    "to lay",
+    "to collapsing"
+   ]
+  },
+  {
+   "headword": "دخستن",
+   "roman": "daxesten",
+   "pos": "verb",
+   "glosses": [
+    "to sticking",
+    "to plunging"
+   ]
+  },
+  {
+   "headword": "در بکشی‌ین",
+   "roman": "dar bakšiyen",
+   "pos": "verb",
+   "glosses": [
+    "to extract",
+    "to confess (from someone)"
+   ]
+  },
+  {
+   "headword": "در بموئن",
+   "roman": "dar bemu'en",
+   "pos": "verb",
+   "glosses": [
+    "to pull out",
+    "to coming out"
+   ]
+  },
+  {
+   "headword": "در هکتن",
+   "roman": "dar heketen",
+   "pos": "verb",
+   "glosses": [
+    "to clash"
+   ]
+  },
+  {
+   "headword": "دس",
+   "roman": "das",
+   "pos": "noun",
+   "glosses": [
+    "hand"
+   ]
+  },
+  {
+   "headword": "دشنی‌ین",
+   "roman": "dašniyen",
+   "pos": "verb",
+   "glosses": [
+    "to poured (for liquids)"
+   ]
+  },
+  {
+   "headword": "دکاشتن",
+   "roman": "dekāšten",
+   "pos": "verb",
+   "glosses": [
+    "to plant; to grow"
+   ]
+  },
+  {
+   "headword": "دکتن",
+   "roman": "daketen",
+   "pos": "verb",
+   "glosses": [
+    "to fall"
+   ]
+  },
+  {
+   "headword": "دکردن",
+   "roman": "dakerden",
+   "pos": "verb",
+   "glosses": [
+    "to do",
+    "to pouring",
+    "to wearing"
+   ]
+  },
+  {
+   "headword": "دکشی‌ین",
+   "roman": "dakšiyen",
+   "pos": "verb",
+   "glosses": [
+    "to draw",
+    "to smoke"
+   ]
+  },
+  {
+   "headword": "دگاردنی‌ین",
+   "roman": "degārdeniyen",
+   "pos": "verb",
+   "glosses": [
+    "to organize, to manage",
+    "to return",
+    "to change",
+    "to translate"
+   ]
+  },
+  {
+   "headword": "دگرستن",
+   "roman": "dageresten",
+   "pos": "verb",
+   "glosses": [
+    "to return",
+    "to change"
+   ]
+  },
+  {
+   "headword": "دگیشتن",
+   "roman": "dagišten",
+   "pos": "verb",
+   "glosses": [
+    "to drew",
+    "to sucking"
+   ]
+  },
+  {
+   "headword": "دل بسوتن",
+   "roman": "dıl basuten",
+   "pos": "verb",
+   "glosses": [
+    "to felt sorry for"
+   ]
+  },
+  {
+   "headword": "دماستن",
+   "roman": "demāsten",
+   "pos": "verb",
+   "glosses": [
+    "to stick",
+    "to get stuck in"
+   ]
+  },
+  {
+   "headword": "دماسنی‌ین",
+   "roman": "demāseniyen",
+   "pos": "verb",
+   "glosses": [
+    "to stick (something), to paste"
+   ]
+  },
+  {
+   "headword": "دمبک",
+   "roman": "dambek",
+   "pos": "noun",
+   "glosses": [
+    "drum"
+   ]
+  },
+  {
+   "headword": "دم‌بلاسکن",
+   "roman": "dëm-blâsken",
+   "pos": "noun",
+   "glosses": [
+    "wagtail"
+   ]
+  },
+  {
+   "headword": "دمتن",
+   "roman": "dameten",
+   "pos": "verb",
+   "glosses": [
+    "to walk on, trample, tread"
+   ]
+  },
+  {
+   "headword": "دمردستن",
+   "roman": "damerdesten",
+   "pos": "verb",
+   "glosses": [
+    "to turn off"
+   ]
+  },
+  {
+   "headword": "دمس",
+   "roman": "demes",
+   "pos": "noun",
+   "glosses": [
+    "A one- or two-year-old calf"
+   ]
+  },
+  {
+   "headword": "دمیشتن",
+   "roman": "damıšten",
+   "pos": "verb",
+   "glosses": [
+    "to peeing, urinate"
+   ]
+  },
+  {
+   "headword": "دنیشتن",
+   "roman": "daništen",
+   "pos": "verb",
+   "glosses": [
+    "to indigestion"
+   ]
+  },
+  {
+   "headword": "دوآج",
+   "roman": "duâj",
+   "pos": "noun",
+   "glosses": [
+    "blanket"
+   ]
+  },
+  {
+   "headword": "دوستن",
+   "roman": "davesten",
+   "pos": "verb",
+   "glosses": [
+    "to close"
+   ]
+  },
+  {
+   "headword": "دونسن",
+   "roman": "dunessen",
+   "pos": "verb",
+   "glosses": [
+    "to know (something)"
+   ]
+  },
+  {
+   "headword": "ده",
+   "roman": "da",
+   "pos": "num",
+   "glosses": [
+    "ten"
+   ]
+  },
+  {
+   "headword": "دیافری‌ین",
+   "roman": "diyāfriyen",
+   "pos": "verb",
+   "glosses": [
+    "to create"
+   ]
+  },
+  {
+   "headword": "دیزنون",
+   "roman": "diznun",
+   "pos": "noun",
+   "glosses": [
+    "metal tripod placed over fire and holds pots or pans for cooking."
+   ]
+  },
+  {
+   "headword": "دیما",
+   "roman": "dimâ",
+   "pos": "noun",
+   "glosses": [
+    "homeland"
+   ]
+  },
+  {
+   "headword": "دیمی",
+   "roman": "dimi",
+   "pos": "noun",
+   "glosses": [
+    "pink"
+   ]
+  },
+  {
+   "headword": "دینگوئن",
+   "roman": "dingu'en",
+   "pos": "verb",
+   "glosses": [
+    "to put"
+   ]
+  },
+  {
+   "headword": "راغون",
+   "roman": "râqun",
+   "pos": "noun",
+   "glosses": [
+    "oil (liquid fat)"
+   ]
+  },
+  {
+   "headword": "رسن",
+   "roman": "rasen",
+   "pos": "noun",
+   "glosses": [
+    "rope"
+   ]
+  },
+  {
+   "headword": "روجا",
+   "roman": "rujā",
+   "pos": "noun",
+   "glosses": [
+    "Sirius"
+   ]
+  },
+  {
+   "headword": "روخنه",
+   "roman": "rôxene",
+   "pos": "noun",
+   "glosses": [
+    "river"
+   ]
+  },
+  {
+   "headword": "ریکا",
+   "roman": "rikâ",
+   "pos": "noun",
+   "glosses": [
+    "boy"
+   ]
+  },
+  {
+   "headword": "زلاغ",
+   "roman": "zlāq",
+   "pos": "noun",
+   "glosses": [
+    "baby, infant"
+   ]
+  },
+  {
+   "headword": "زلکا",
+   "roman": "zelkā",
+   "pos": "noun",
+   "glosses": [
+    "A small unripe fruit of the genus Prunus."
+   ]
+  },
+  {
+   "headword": "زمسن",
+   "roman": "zëmëssën",
+   "pos": "noun",
+   "glosses": [
+    "winter"
+   ]
+  },
+  {
+   "headword": "زوون",
+   "roman": "zëvun",
+   "pos": "noun",
+   "glosses": [
+    "tongue",
+    "language"
+   ]
+  },
+  {
+   "headword": "ساجه",
+   "roman": "sâje",
+   "pos": "noun",
+   "glosses": [
+    "broom"
+   ]
+  },
+  {
+   "headword": "سازه",
+   "roman": "sâze",
+   "pos": "noun",
+   "glosses": [
+    "broom"
+   ]
+  },
+  {
+   "headword": "سامون",
+   "roman": "sâmun",
+   "pos": "noun",
+   "glosses": [
+    "border"
+   ]
+  },
+  {
+   "headword": "سج",
+   "roman": "sej",
+   "pos": "noun",
+   "glosses": [
+    "black kashk"
+   ]
+  },
+  {
+   "headword": "سحر",
+   "roman": "sahar",
+   "pos": "noun",
+   "glosses": [
+    "dawn"
+   ]
+  },
+  {
+   "headword": "سرشن",
+   "roman": "saršan",
+   "pos": "adj",
+   "glosses": [
+    "full"
+   ]
+  },
+  {
+   "headword": "سره",
+   "roman": "sere",
+   "pos": "noun",
+   "glosses": [
+    "house",
+    "barn"
+   ]
+  },
+  {
+   "headword": "سره",
+   "roman": "sere",
+   "pos": "noun",
+   "glosses": [
+    "cheap",
+    "good price",
+    "worthy"
+   ]
+  },
+  {
+   "headword": "سره",
+   "roman": "sere",
+   "pos": "noun",
+   "glosses": [
+    "annoyance",
+    "nuisance"
+   ]
+  },
+  {
+   "headword": "سک",
+   "roman": "sek",
+   "pos": "noun",
+   "glosses": [
+    "orphan"
+   ]
+  },
+  {
+   "headword": "سک",
+   "roman": "sek",
+   "pos": "adj",
+   "glosses": [
+    "orphan",
+    "orphaned"
+   ]
+  },
+  {
+   "headword": "سک",
+   "roman": "sak",
+   "pos": "adj",
+   "glosses": [
+    "hard",
+    "difficult"
+   ]
+  },
+  {
+   "headword": "سک",
+   "roman": "sak",
+   "pos": "noun",
+   "glosses": [
+    "dog"
+   ]
+  },
+  {
+   "headword": "سلاپ",
+   "roman": "slâp",
+   "pos": "adj",
+   "glosses": [
+    "bare, naked",
+    "poor (used to express pity)"
+   ]
+  },
+  {
+   "headword": "سلام",
+   "roman": "selâm",
+   "pos": "intj",
+   "glosses": [
+    "hello"
+   ]
+  },
+  {
+   "headword": "سما",
+   "roman": "samâ",
+   "pos": "noun",
+   "glosses": [
+    "dance"
+   ]
+  },
+  {
+   "headword": "سمشکه",
+   "roman": "semeške",
+   "pos": "noun",
+   "glosses": [
+    "sunflower seeds"
+   ]
+  },
+  {
+   "headword": "سو",
+   "roman": "so",
+   "pos": "noun",
+   "glosses": [
+    "ethnicity",
+    "breed, type"
+   ]
+  },
+  {
+   "headword": "سو",
+   "roman": "so",
+   "pos": "noun",
+   "glosses": [
+    "grinding",
+    "sharpening"
+   ]
+  },
+  {
+   "headword": "سو",
+   "roman": "su",
+   "pos": "noun",
+   "glosses": [
+    "igniting"
+   ]
+  },
+  {
+   "headword": "سوال",
+   "roman": "suâl",
+   "pos": "noun",
+   "glosses": [
+    "forehead"
+   ]
+  },
+  {
+   "headword": "سوال",
+   "roman": "sa'âl",
+   "pos": "noun",
+   "glosses": [
+    "question"
+   ]
+  },
+  {
+   "headword": "سوچو",
+   "roman": "suču",
+   "pos": "noun",
+   "glosses": [
+    "torch"
+   ]
+  },
+  {
+   "headword": "سوز",
+   "roman": "savz",
+   "pos": "noun",
+   "glosses": [
+    "green"
+   ]
+  },
+  {
+   "headword": "سوز",
+   "roman": "söz bayyen",
+   "pos": "verb",
+   "glosses": [
+    "bloom, flourish"
+   ]
+  },
+  {
+   "headword": "سه",
+   "roman": "se",
+   "pos": "noun",
+   "glosses": [
+    "apple"
+   ]
+  },
+  {
+   "headword": "سه",
+   "roman": "se",
+   "pos": "num",
+   "glosses": [
+    "three"
+   ]
+  },
+  {
+   "headword": "سیکا",
+   "roman": "sikâ",
+   "pos": "noun",
+   "glosses": [
+    "duck"
+   ]
+  },
+  {
+   "headword": "سیم",
+   "roman": "sim",
+   "pos": "noun",
+   "glosses": [
+    "mold"
+   ]
+  },
+  {
+   "headword": "سیو",
+   "roman": "siyo",
+   "pos": "noun",
+   "glosses": [
+    "black"
+   ]
+  },
+  {
+   "headword": "شال",
+   "roman": "šâl",
+   "pos": "noun",
+   "glosses": [
+    "jackal"
+   ]
+  },
+  {
+   "headword": "شروین",
+   "roman": "šervin",
+   "pos": "name",
+   "glosses": [
+    "a male given name, Shervin"
+   ]
+  },
+  {
+   "headword": "شش",
+   "roman": "šeš",
+   "pos": "num",
+   "glosses": [
+    "six"
+   ]
+  },
+  {
+   "headword": "شکر",
+   "roman": "šaker",
+   "pos": "noun",
+   "glosses": [
+    "sugar"
+   ]
+  },
+  {
+   "headword": "شمه",
+   "roman": "šeme",
+   "pos": "det",
+   "glosses": [
+    "your"
+   ]
+  },
+  {
+   "headword": "شو",
+   "roman": "šu",
+   "pos": "noun",
+   "glosses": [
+    "night"
+   ]
+  },
+  {
+   "headword": "شوپرپری",
+   "roman": "šö-parpari",
+   "pos": "noun",
+   "glosses": [
+    "bat"
+   ]
+  },
+  {
+   "headword": "شوکا",
+   "roman": "šukâ",
+   "pos": "noun",
+   "glosses": [
+    "roe deer"
+   ]
+  },
+  {
+   "headword": "شیش",
+   "roman": "šiš",
+   "pos": "noun",
+   "glosses": [
+    "twig, switch"
+   ]
+  },
+  {
+   "headword": "صب",
+   "roman": "seb",
+   "pos": "noun",
+   "glosses": [
+    "morning"
+   ]
+  },
+  {
+   "headword": "صوائی",
+   "roman": "sevâi",
+   "pos": "noun",
+   "glosses": [
+    "morning"
+   ]
+  },
+  {
+   "headword": "صوی",
+   "roman": "sevi",
+   "pos": "noun",
+   "glosses": [
+    "morning"
+   ]
+  },
+  {
+   "headword": "فرمنی",
+   "roman": "fërmeni",
+   "pos": "noun",
+   "glosses": [
+    "persimmon"
+   ]
+  },
+  {
+   "headword": "فرهنگ",
+   "roman": "Farheng",
+   "pos": "name",
+   "glosses": [
+    "a male given name"
+   ]
+  },
+  {
+   "headword": "فک",
+   "roman": "fek",
+   "pos": "noun",
+   "glosses": [
+    "willow"
+   ]
+  },
+  {
+   "headword": "فل",
+   "roman": "fel",
+   "pos": "noun",
+   "glosses": [
+    "embers, smoldering ash"
+   ]
+  },
+  {
+   "headword": "فلوه",
+   "roman": "fëlve",
+   "pos": "noun",
+   "glosses": [
+    "fenugreek"
+   ]
+  },
+  {
+   "headword": "فنر",
+   "roman": "fenar",
+   "pos": "noun",
+   "glosses": [
+    "lantern"
+   ]
+  },
+  {
+   "headword": "قبا",
+   "roman": "qabā",
+   "pos": "noun",
+   "glosses": [
+    "coat"
+   ]
+  },
+  {
+   "headword": "قتول",
+   "roman": "qetul",
+   "pos": "noun",
+   "glosses": [
+    "wink"
+   ]
+  },
+  {
+   "headword": "کاچیله",
+   "roman": "kāčile",
+   "pos": "noun",
+   "glosses": [
+    "cookie"
+   ]
+  },
+  {
+   "headword": "کالجار",
+   "roman": "kâlıjâr",
+   "pos": "noun",
+   "glosses": [
+    "battlefield",
+    "campaign"
+   ]
+  },
+  {
+   "headword": "کالنگ",
+   "roman": "kālang",
+   "pos": "noun",
+   "glosses": [
+    "pickaxe"
+   ]
+  },
+  {
+   "headword": "کانجی",
+   "roman": "kânji",
+   "pos": "noun",
+   "glosses": [
+    "sesame"
+   ]
+  },
+  {
+   "headword": "کئی",
+   "roman": "ka'i",
+   "pos": "noun",
+   "glosses": [
+    "squash, gourd"
+   ]
+  },
+  {
+   "headword": "کپر",
+   "roman": "këper",
+   "pos": "noun",
+   "glosses": [
+    "bush"
+   ]
+  },
+  {
+   "headword": "کپل",
+   "roman": "kappel",
+   "pos": "noun",
+   "glosses": [
+    "butt cheek"
+   ]
+  },
+  {
+   "headword": "کتار",
+   "roman": "ketâr",
+   "pos": "noun",
+   "glosses": [
+    "jaw, jawbone"
+   ]
+  },
+  {
+   "headword": "کتکا",
+   "roman": "këtkâ",
+   "pos": "noun",
+   "glosses": [
+    "puppy"
+   ]
+  },
+  {
+   "headword": "کتل",
+   "roman": "katel",
+   "pos": "noun",
+   "glosses": [
+    "log"
+   ]
+  },
+  {
+   "headword": "کته",
+   "roman": "kata",
+   "pos": "noun",
+   "glosses": [
+    "boiled rice"
+   ]
+  },
+  {
+   "headword": "کته",
+   "roman": "këta",
+   "pos": "noun",
+   "glosses": [
+    "whelp, cub"
+   ]
+  },
+  {
+   "headword": "کچلاب",
+   "roman": "keçelāb",
+   "pos": "noun",
+   "glosses": [
+    "eggshell"
+   ]
+  },
+  {
+   "headword": "کچه",
+   "roman": "kače",
+   "pos": "noun",
+   "glosses": [
+    "spoon"
+   ]
+  },
+  {
+   "headword": "کچیک",
+   "roman": "kıĉik",
+   "pos": "adj",
+   "glosses": [
+    "small"
+   ]
+  },
+  {
+   "headword": "کرب",
+   "roman": "karb",
+   "pos": "noun",
+   "glosses": [
+    "field maple (Acer campestre)"
+   ]
+  },
+  {
+   "headword": "کرد",
+   "roman": "kërd",
+   "pos": "noun",
+   "glosses": [
+    "shepherd"
+   ]
+  },
+  {
+   "headword": "کرزل",
+   "roman": "korzel",
+   "pos": "noun",
+   "glosses": [
+    "hornbeam"
+   ]
+  },
+  {
+   "headword": "کرفا",
+   "roman": "kerfâ",
+   "pos": "noun",
+   "glosses": [
+    "fishing net"
+   ]
+  },
+  {
+   "headword": "کرک",
+   "roman": "kërk",
+   "pos": "noun",
+   "glosses": [
+    "chicken",
+    "hen"
+   ]
+  },
+  {
+   "headword": "کشور",
+   "roman": null,
+   "pos": "noun",
+   "glosses": [
+    "country"
+   ]
+  },
+  {
+   "headword": "کل",
+   "roman": "kal",
+   "pos": "adj",
+   "glosses": [
+    "bald"
+   ]
+  },
+  {
+   "headword": "کل",
+   "roman": "kël",
+   "pos": "adj",
+   "glosses": [
+    "short",
+    "dull"
+   ]
+  },
+  {
+   "headword": "کلا",
+   "roman": "-kalā",
+   "pos": "suffix",
+   "glosses": [
+    "Forms names of towns and populated or inhabited areas."
+   ]
+  },
+  {
+   "headword": "کلا",
+   "roman": "kalâ",
+   "pos": "noun",
+   "glosses": [
+    "earthen pot"
+   ]
+  },
+  {
+   "headword": "کلاچک",
+   "roman": "kalâček",
+   "pos": "noun",
+   "glosses": [
+    "seashell",
+    "scallop"
+   ]
+  },
+  {
+   "headword": "کلم",
+   "roman": "këlëm",
+   "pos": "noun",
+   "glosses": [
+    "barn, stall"
+   ]
+  },
+  {
+   "headword": "کلماغ",
+   "roman": "kalmâq",
+   "pos": "noun",
+   "glosses": [
+    "stick"
+   ]
+  },
+  {
+   "headword": "کلن",
+   "roman": "klen",
+   "pos": "noun",
+   "glosses": [
+    "ash"
+   ]
+  },
+  {
+   "headword": "کلونی",
+   "roman": "kelveni",
+   "pos": "noun",
+   "glosses": [
+    "snub nose",
+    "nightmare (demon)"
+   ]
+  },
+  {
+   "headword": "کله",
+   "roman": "kala",
+   "pos": "noun",
+   "glosses": [
+    "hearth"
+   ]
+  },
+  {
+   "headword": "کله",
+   "roman": "kele",
+   "pos": "noun",
+   "glosses": [
+    "ditch, canal"
+   ]
+  },
+  {
+   "headword": "کله",
+   "roman": "këla",
+   "pos": "noun",
+   "glosses": [
+    "small; young (of animals)"
+   ]
+  },
+  {
+   "headword": "کلی",
+   "roman": "kli",
+   "pos": "noun",
+   "glosses": [
+    "key"
+   ]
+  },
+  {
+   "headword": "کمل",
+   "roman": "kamel",
+   "pos": "noun",
+   "glosses": [
+    "straw"
+   ]
+  },
+  {
+   "headword": "کنجی",
+   "roman": "kenji",
+   "pos": "noun",
+   "glosses": [
+    "sesame"
+   ]
+  },
+  {
+   "headword": "کنس",
+   "roman": "kënes",
+   "pos": "noun",
+   "glosses": [
+    "medlar"
+   ]
+  },
+  {
+   "headword": "کنگ",
+   "roman": "keng",
+   "pos": "noun",
+   "glosses": [
+    "butt"
+   ]
+  },
+  {
+   "headword": "کوتر",
+   "roman": "kuter",
+   "pos": "noun",
+   "glosses": [
+    "pigeon"
+   ]
+  },
+  {
+   "headword": "کورماز",
+   "roman": "kormâz",
+   "pos": "noun",
+   "glosses": [
+    "fly, insect"
+   ]
+  },
+  {
+   "headword": "کول",
+   "roman": "kul",
+   "pos": "noun",
+   "glosses": [
+    "tree bark",
+    "skin"
+   ]
+  },
+  {
+   "headword": "کول",
+   "roman": "kul",
+   "pos": "noun",
+   "glosses": [
+    "hill"
+   ]
+  },
+  {
+   "headword": "کول",
+   "roman": "kul",
+   "pos": "noun",
+   "glosses": [
+    "boiling"
+   ]
+  },
+  {
+   "headword": "کهو",
+   "roman": "kahu",
+   "pos": "noun",
+   "glosses": [
+    "blue"
+   ]
+  },
+  {
+   "headword": "کهو",
+   "roman": "kahu",
+   "pos": "noun",
+   "glosses": [
+    "lettuce"
+   ]
+  },
+  {
+   "headword": "کهوک",
+   "roman": "kahuk",
+   "pos": "noun",
+   "glosses": [
+    "lettuce"
+   ]
+  },
+  {
+   "headword": "کیجا",
+   "roman": "kijâ",
+   "pos": "noun",
+   "glosses": [
+    "girl"
+   ]
+  },
+  {
+   "headword": "کیله",
+   "roman": "kila",
+   "pos": "noun",
+   "glosses": [
+    "alternative form of کله (kele, “canal”)",
+    "a measure (unit of measurement)"
+   ]
+  },
+  {
+   "headword": "کینگ",
+   "roman": "king",
+   "pos": "noun",
+   "glosses": [
+    "butt"
+   ]
+  },
+  {
+   "headword": "گالش",
+   "roman": "gāleš",
+   "pos": "noun",
+   "glosses": [
+    "cowherd"
+   ]
+  },
+  {
+   "headword": "گپ",
+   "roman": "gap",
+   "pos": "noun",
+   "glosses": [
+    "discussion"
+   ]
+  },
+  {
+   "headword": "گت",
+   "roman": "gat",
+   "pos": "adj",
+   "glosses": [
+    "great",
+    "big"
+   ]
+  },
+  {
+   "headword": "گته",
+   "roman": "gate",
+   "pos": "adj",
+   "glosses": [
+    "big"
+   ]
+  },
+  {
+   "headword": "گدک",
+   "roman": "gadek",
+   "pos": "noun",
+   "glosses": [
+    "water buffalo calf"
+   ]
+  },
+  {
+   "headword": "گرواز",
+   "roman": "gervâz",
+   "pos": "noun",
+   "glosses": [
+    "spade, shovel"
+   ]
+  },
+  {
+   "headword": "گزر",
+   "roman": "gazer",
+   "pos": "noun",
+   "glosses": [
+    "carrot"
+   ]
+  },
+  {
+   "headword": "گس",
+   "roman": "ges",
+   "pos": "noun",
+   "glosses": [
+    "neck"
+   ]
+  },
+  {
+   "headword": "گل",
+   "roman": "gal",
+   "pos": "noun",
+   "glosses": [
+    "mouse"
+   ]
+  },
+  {
+   "headword": "گل",
+   "roman": "gël",
+   "pos": "noun",
+   "glosses": [
+    "flower"
+   ]
+  },
+  {
+   "headword": "گلکی",
+   "roman": "Geleki",
+   "pos": "name",
+   "glosses": [
+    "Mazanderani language"
+   ]
+  },
+  {
+   "headword": "گلکی",
+   "roman": "Gelek",
+   "pos": "adj",
+   "glosses": [
+    "Mazanderani"
+   ]
+  },
+  {
+   "headword": "گلی",
+   "roman": "gali",
+   "pos": "noun",
+   "glosses": [
+    "throat"
+   ]
+  },
+  {
+   "headword": "گو",
+   "roman": "gô",
+   "pos": "noun",
+   "glosses": [
+    "cow"
+   ]
+  },
+  {
+   "headword": "گومش",
+   "roman": "gōmeš",
+   "pos": "noun",
+   "glosses": [
+    "buffalo"
+   ]
+  },
+  {
+   "headword": "لاب",
+   "roman": "lāb",
+   "pos": "noun",
+   "glosses": [
+    "part, piece",
+    "split, burst"
+   ]
+  },
+  {
+   "headword": "لاقلی",
+   "roman": "lāqeli",
+   "pos": "noun",
+   "glosses": [
+    "frying pan"
+   ]
+  },
+  {
+   "headword": "لچر",
+   "roman": "lačer",
+   "pos": "adj",
+   "glosses": [
+    "dirty"
+   ]
+  },
+  {
+   "headword": "لل",
+   "roman": "lal",
+   "pos": "noun",
+   "glosses": [
+    "mosquito"
+   ]
+  },
+  {
+   "headword": "لم",
+   "roman": "lam",
+   "pos": "noun",
+   "glosses": [
+    "bramble"
+   ]
+  },
+  {
+   "headword": "لم",
+   "roman": "lem",
+   "pos": "noun",
+   "glosses": [
+    "filth"
+   ]
+  },
+  {
+   "headword": "لنگ",
+   "roman": "ling",
+   "pos": "noun",
+   "glosses": [
+    "leg"
+   ]
+  },
+  {
+   "headword": "لور",
+   "roman": "levar",
+   "pos": "noun",
+   "glosses": [
+    "Oriental hornbeam (Carpinus orientalis)"
+   ]
+  },
+  {
+   "headword": "لوشه",
+   "roman": "luše",
+   "pos": "noun",
+   "glosses": [
+    "lip"
+   ]
+  },
+  {
+   "headword": "لوه",
+   "roman": "lave",
+   "pos": "noun",
+   "glosses": [
+    "cooking pot"
+   ]
+  },
+  {
+   "headword": "لوه",
+   "roman": "lowe",
+   "pos": "noun",
+   "glosses": [
+    "dog's bark"
+   ]
+  },
+  {
+   "headword": "لیر",
+   "roman": "lir",
+   "pos": "noun",
+   "glosses": [
+    "roar, bellow"
+   ]
+  },
+  {
+   "headword": "لیسک",
+   "roman": "lisak",
+   "pos": "noun",
+   "glosses": [
+    "snail"
+   ]
+  },
+  {
+   "headword": "لینگ",
+   "roman": "ling",
+   "pos": "noun",
+   "glosses": [
+    "leg"
+   ]
+  },
+  {
+   "headword": "مار",
+   "roman": "mâr",
+   "pos": "noun",
+   "glosses": [
+    "mother"
+   ]
+  },
+  {
+   "headword": "ماز",
+   "roman": "mâz",
+   "pos": "noun",
+   "glosses": [
+    "alternative form of مهاز (mehāz, “fly”)"
+   ]
+  },
+  {
+   "headword": "مازرون",
+   "roman": "Mâzerun",
+   "pos": "name",
+   "glosses": [
+    "Mazandaran"
+   ]
+  },
+  {
+   "headword": "مازرونی",
+   "roman": "Mâzeruni",
+   "pos": "name",
+   "glosses": [
+    "Mazanderani language"
+   ]
+  },
+  {
+   "headword": "مازرونی",
+   "roman": "mâzeruni",
+   "pos": "adj",
+   "glosses": [
+    "Mazanderani"
+   ]
+  },
+  {
+   "headword": "ماس",
+   "roman": "mās",
+   "pos": "noun",
+   "glosses": [
+    "yoghurt"
+   ]
+  },
+  {
+   "headword": "متکا",
+   "roman": "matkâ",
+   "pos": "noun",
+   "glosses": [
+    "pillow"
+   ]
+  },
+  {
+   "headword": "مجیک",
+   "roman": "mejik",
+   "pos": "noun",
+   "glosses": [
+    "eyelash"
+   ]
+  },
+  {
+   "headword": "مرجی",
+   "roman": "marji",
+   "pos": "noun",
+   "glosses": [
+    "lentil"
+   ]
+  },
+  {
+   "headword": "مرغانه",
+   "roman": "merğâne",
+   "pos": "noun",
+   "glosses": [
+    "chicken egg"
+   ]
+  },
+  {
+   "headword": "مرغنه",
+   "roman": "mërğene",
+   "pos": "noun",
+   "glosses": [
+    "chicken egg",
+    "egg"
+   ]
+  },
+  {
+   "headword": "مرقاض",
+   "roman": "merqāz",
+   "pos": "noun",
+   "glosses": [
+    "scissors, snippers, shears"
+   ]
+  },
+  {
+   "headword": "مژیک",
+   "roman": "mežik",
+   "pos": "noun",
+   "glosses": [
+    "eyelash"
+   ]
+  },
+  {
+   "headword": "مستک",
+   "roman": "mastek",
+   "pos": "noun",
+   "glosses": [
+    "cocklebur"
+   ]
+  },
+  {
+   "headword": "مسلمون",
+   "roman": "mosalmun",
+   "pos": "noun",
+   "glosses": [
+    "Muslim"
+   ]
+  },
+  {
+   "headword": "مشت",
+   "roman": "mašt",
+   "pos": "adj",
+   "glosses": [
+    "full"
+   ]
+  },
+  {
+   "headword": "مک",
+   "roman": "mak",
+   "pos": "noun",
+   "glosses": [
+    "dandruff"
+   ]
+  },
+  {
+   "headword": "ملیجه",
+   "roman": "melije",
+   "pos": "noun",
+   "glosses": [
+    "ant"
+   ]
+  },
+  {
+   "headword": "ممرز",
+   "roman": "mamrez",
+   "pos": "noun",
+   "glosses": [
+    "hornbeam"
+   ]
+  },
+  {
+   "headword": "ممیج",
+   "roman": "mamij",
+   "pos": "noun",
+   "glosses": [
+    "raisin"
+   ]
+  },
+  {
+   "headword": "موس",
+   "roman": "mus",
+   "pos": "noun",
+   "glosses": [
+    "buttocks"
+   ]
+  },
+  {
+   "headword": "موقع",
+   "roman": "moqa",
+   "pos": "noun",
+   "glosses": [
+    "time, moment (instance of time)"
+   ]
+  },
+  {
+   "headword": "مه",
+   "roman": "me",
+   "pos": "det",
+   "glosses": [
+    "my"
+   ]
+  },
+  {
+   "headword": "می",
+   "roman": "mi",
+   "pos": "noun",
+   "glosses": [
+    "hair"
+   ]
+  },
+  {
+   "headword": "میچکا",
+   "roman": "mičkâ",
+   "pos": "noun",
+   "glosses": [
+    "sparrow"
+   ]
+  },
+  {
+   "headword": "نا",
+   "roman": "nâ",
+   "pos": "particle",
+   "glosses": [
+    "no"
+   ]
+  },
+  {
+   "headword": "نال",
+   "roman": "nâl",
+   "pos": "noun",
+   "glosses": [
+    "horseshoe"
+   ]
+  },
+  {
+   "headword": "نخد",
+   "roman": "naxed",
+   "pos": "noun",
+   "glosses": [
+    "chickpea"
+   ]
+  },
+  {
+   "headword": "نو",
+   "roman": "nu",
+   "pos": "adj",
+   "glosses": [
+    "new"
+   ]
+  },
+  {
+   "headword": "نو",
+   "roman": "nô",
+   "pos": "noun",
+   "glosses": [
+    "boat, small ship",
+    "trough"
+   ]
+  },
+  {
+   "headword": "نه",
+   "roman": "ne",
+   "pos": "num",
+   "glosses": [
+    "nine"
+   ]
+  },
+  {
+   "headword": "نیما",
+   "roman": "Nima",
+   "pos": "noun",
+   "glosses": [
+    "archer",
+    "famous"
+   ]
+  },
+  {
+   "headword": "نیما",
+   "roman": "Nimā",
+   "pos": "name",
+   "glosses": [
+    "a male given name, Nima"
+   ]
+  },
+  {
+   "headword": "وا",
+   "roman": "vâ",
+   "pos": "noun",
+   "glosses": [
+    "air",
+    "weather",
+    "pride, vanity"
+   ]
+  },
+  {
+   "headword": "وا",
+   "roman": "vâ",
+   "pos": "noun",
+   "glosses": [
+    "wind",
+    "swell",
+    "a disease that affects sheep’s livers and other body parts"
+   ]
+  },
+  {
+   "headword": "وا",
+   "roman": "vâ",
+   "pos": "noun",
+   "glosses": [
+    "open"
+   ]
+  },
+  {
+   "headword": "واجار",
+   "roman": "vājār",
+   "pos": "noun",
+   "glosses": [
+    "known, famous"
+   ]
+  },
+  {
+   "headword": "واچیک",
+   "roman": "vâčik",
+   "pos": "noun",
+   "glosses": [
+    "game",
+    "joke"
+   ]
+  },
+  {
+   "headword": "وارش",
+   "roman": "vâreš",
+   "pos": "noun",
+   "glosses": [
+    "rain"
+   ]
+  },
+  {
+   "headword": "واش",
+   "roman": "vâš",
+   "pos": "noun",
+   "glosses": [
+    "grass, herb"
+   ]
+  },
+  {
+   "headword": "واشه",
+   "roman": "vāše",
+   "pos": "noun",
+   "glosses": [
+    "sparrowhawk"
+   ]
+  },
+  {
+   "headword": "وجین",
+   "roman": "vejin",
+   "pos": "noun",
+   "glosses": [
+    "weeding"
+   ]
+  },
+  {
+   "headword": "وچه",
+   "roman": "vaĉe",
+   "pos": "noun",
+   "glosses": [
+    "child, kid"
+   ]
+  },
+  {
+   "headword": "ور",
+   "roman": "var",
+   "pos": "noun",
+   "glosses": [
+    "corner",
+    "side",
+    "edge",
+    "flank",
+    "way, direction"
+   ]
+  },
+  {
+   "headword": "ور دگاردنی‌ین",
+   "roman": "degārdeniyen",
+   "pos": "verb",
+   "glosses": [
+    "to return",
+    "to translate"
+   ]
+  },
+  {
+   "headword": "ور دگرستن",
+   "roman": "var dageresten",
+   "pos": "verb",
+   "glosses": [
+    "to return"
+   ]
+  },
+  {
+   "headword": "وراز",
+   "roman": "verâz",
+   "pos": "noun",
+   "glosses": [
+    "wild boar",
+    "hog"
+   ]
+  },
+  {
+   "headword": "ورزا",
+   "roman": "verzâ",
+   "pos": "noun",
+   "glosses": [
+    "ox"
+   ]
+  },
+  {
+   "headword": "ورگ",
+   "roman": "vërg",
+   "pos": "noun",
+   "glosses": [
+    "wolf"
+   ]
+  },
+  {
+   "headword": "ورول",
+   "roman": "vorul",
+   "pos": "noun",
+   "glosses": [
+    "A butterfly that is believed appear out of nowhere after death of a loved one."
+   ]
+  },
+  {
+   "headword": "وسنی",
+   "roman": "vasni",
+   "pos": "noun",
+   "glosses": [
+    "sister-wife"
+   ]
+  },
+  {
+   "headword": "وشونه",
+   "roman": "vešune",
+   "pos": "det",
+   "glosses": [
+    "their"
+   ]
+  },
+  {
+   "headword": "وک",
+   "roman": "vak",
+   "pos": "noun",
+   "glosses": [
+    "frog"
+   ]
+  },
+  {
+   "headword": "وگ",
+   "roman": "vag",
+   "pos": "noun",
+   "glosses": [
+    "alternative form of وک"
+   ]
+  },
+  {
+   "headword": "ول",
+   "roman": "val",
+   "pos": "adj",
+   "glosses": [
+    "bent, crooked"
+   ]
+  },
+  {
+   "headword": "ولک",
+   "roman": "valek",
+   "pos": "noun",
+   "glosses": [
+    "grouch"
+   ]
+  },
+  {
+   "headword": "وند",
+   "roman": "vand",
+   "pos": "noun",
+   "glosses": [
+    "spider"
+   ]
+  },
+  {
+   "headword": "ونگ",
+   "roman": "vang",
+   "pos": "noun",
+   "glosses": [
+    "voice, sound, noise"
+   ]
+  },
+  {
+   "headword": "ونوشه",
+   "roman": "vanūše",
+   "pos": "noun",
+   "glosses": [
+    "violet (flower)"
+   ]
+  },
+  {
+   "headword": "ونوشه",
+   "roman": "Vanūše",
+   "pos": "name",
+   "glosses": [
+    "a female given name, Vanoosheh"
+   ]
+  },
+  {
+   "headword": "ونه",
+   "roman": "vene",
+   "pos": "det",
+   "glosses": [
+    "his",
+    "her",
+    "its"
+   ]
+  },
+  {
+   "headword": "ونه",
+   "roman": "vene",
+   "pos": "verb",
+   "glosses": [
+    "must, have to, should, etc."
+   ]
+  },
+  {
+   "headword": "ونه",
+   "roman": "vene",
+   "pos": "verb",
+   "glosses": [
+    "third-person singular present indicative of بوستن (bavesten)"
+   ]
+  },
+  {
+   "headword": "ویاز",
+   "roman": "viâz",
+   "pos": "noun",
+   "glosses": [
+    "yawn"
+   ]
+  },
+  {
+   "headword": "وینج",
+   "roman": "vinj",
+   "pos": "noun",
+   "glosses": [
+    "rice"
+   ]
+  },
+  {
+   "headword": "وینگوم",
+   "roman": "vingum",
+   "pos": "noun",
+   "glosses": [
+    "eggplant"
+   ]
+  },
+  {
+   "headword": "ویولی",
+   "roman": "viveli",
+   "pos": "noun",
+   "glosses": [
+    "silk tree"
+   ]
+  },
+  {
+   "headword": "هارشیئن",
+   "roman": "hâreši'en",
+   "pos": "verb",
+   "glosses": [
+    "to look",
+    "to watch"
+   ]
+  },
+  {
+   "headword": "هاکردن",
+   "roman": "hākerden",
+   "pos": "verb",
+   "glosses": [
+    "to do"
+   ]
+  },
+  {
+   "headword": "هرانگتن",
+   "roman": "herengetan",
+   "pos": "verb",
+   "glosses": [
+    "to hang",
+    "to shoot"
+   ]
+  },
+  {
+   "headword": "هسکا",
+   "roman": "hassekā",
+   "pos": "noun",
+   "glosses": [
+    "bone"
+   ]
+  },
+  {
+   "headword": "هشت",
+   "roman": "hašt",
+   "pos": "num",
+   "glosses": [
+    "eight"
+   ]
+  },
+  {
+   "headword": "هفت",
+   "roman": "haft",
+   "pos": "num",
+   "glosses": [
+    "seven"
+   ]
+  },
+  {
+   "headword": "هلشرسن",
+   "roman": "helešeressen",
+   "pos": "verb",
+   "glosses": [
+    "to wring"
+   ]
+  },
+  {
+   "headword": "هلوه",
+   "roman": "halve",
+   "pos": "noun",
+   "glosses": [
+    "a yoghurt made of sheep's colostrum."
+   ]
+  },
+  {
+   "headword": "هلی پتکا",
+   "roman": "hali patkâ",
+   "pos": "noun",
+   "glosses": [
+    "A concentrate of sour plum purée; used in many Mazanderani dishes."
+   ]
+  },
+  {
+   "headword": "هنیشتن",
+   "roman": "henishten",
+   "pos": "verb",
+   "glosses": [
+    "to sit down, to sit, to take a seat"
+   ]
+  },
+  {
+   "headword": "هیمه",
+   "roman": "hêma",
+   "pos": "noun",
+   "glosses": [
+    "firewood"
+   ]
+  },
+  {
+   "headword": "یالمان",
+   "roman": "yâlemân",
+   "pos": "noun",
+   "glosses": [
+    "rainbow"
+   ]
+  },
+  {
+   "headword": "یالمان",
+   "roman": "Yâlemân",
+   "pos": "name",
+   "glosses": [
+    "a male given name"
+   ]
+  },
+  {
+   "headword": "یک",
+   "roman": "yak",
+   "pos": "num",
+   "glosses": [
+    "one"
+   ]
+  }
+ ]
+}

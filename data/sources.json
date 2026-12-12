@@ -1,0 +1,94 @@
+{
+  "format": "giltap-web-sources",
+  "updatedAt": "2026-12-12",
+  "policy": "فقط منابعی که مجوزشان اجازه می‌دهد در بستهٔ داده بیایند، دانلود و بازتوزیع می‌شوند. بقیه فقط به‌عنوان لینک/مرجع در اپ معرفی می‌شوند.",
+  "sources": [
+    {
+      "id": "kaikki-mzn",
+      "name": "واژه‌نامهٔ ماشین‌خوان مازندرانی (kaikki.org)",
+      "url": "https://kaikki.org/dictionary/Mazanderani/",
+      "license": "CC BY-SA 3.0 (برگرفته از ویکی‌واژه)",
+      "language": "tabari",
+      "coverage": "۴۷۵ مدخل / ۴۳۷ واژهٔ یکتا",
+      "usage": "bundled",
+      "file": "data/reference/mazanderani-wiktionary.json",
+      "note": "برای معادل‌های طبری و جستجوی مرجع. نام منبع و مجوز باید در «دربارهٔ اپ» بیاید."
+    },
+    {
+      "id": "wiktionary-mzn",
+      "name": "ویکی‌واژه انگلیسی — ردهٔ مازندرانی",
+      "url": "https://en.wiktionary.org/wiki/Category:Mazanderani_lemmas",
+      "license": "CC BY-SA 3.0",
+      "language": "tabari",
+      "coverage": "۲۰۰ صفحه",
+      "usage": "source-of-bundled-data"
+    },
+    {
+      "id": "wiktionary-glk",
+      "name": "ویکی‌واژه انگلیسی — ردهٔ گیلکی",
+      "url": "https://en.wiktionary.org/wiki/Category:Gilaki_lemmas",
+      "license": "CC BY-SA 3.0",
+      "language": "gilaki",
+      "coverage": "۳۷ صفحه",
+      "usage": "link-only",
+      "note": "پوشش کم؛ برای بازبینی دستی مناسب است."
+    },
+    {
+      "id": "gilaki-app",
+      "name": "واژه‌نامهٔ مشارکتی گیلکی (gilaki.app)",
+      "url": "https://gilaki.app/words",
+      "license": "نامشخص / مشارکتی — بازتوزیع انبوه مجاز نیست",
+      "language": "gilaki",
+      "coverage": "۸۱۱ واژه",
+      "usage": "link-only",
+      "note": "در اپ فقط لینک «جستجو در واژه‌نامهٔ گیلکی» گذاشته می‌شود؛ داده کپی نمی‌شود."
+    },
+    {
+      "id": "top1000-gilaki",
+      "name": "Top 1000 Words in Gilaki",
+      "url": "https://github.com/LordArma/Top-1000-Words-in-Gilaki",
+      "license": "GPL-3.0",
+      "language": "gilaki",
+      "coverage": "۱۰۰۰ واژه با ترجمهٔ فارسی و انگلیسی",
+      "usage": "link-only",
+      "note": "مجوز GPL با اپ بسته سازگار نیست؛ فقط برای بازبینی دستی و لینک معرفی."
+    },
+    {
+      "id": "tabari-dic",
+      "name": "لغت‌نامهٔ طبری (tabari-dic.ir)",
+      "url": "https://tabari-dic.ir/",
+      "license": "نامشخص",
+      "language": "tabari",
+      "coverage": "واژه‌نامهٔ آنلاین",
+      "usage": "link-only"
+    },
+    {
+      "id": "mazanddic",
+      "name": "واژه‌نامهٔ طبری (mazanddic.ir)",
+      "url": "https://mazanddic.ir/",
+      "license": "نامشخص",
+      "language": "tabari",
+      "coverage": "واژه‌نامهٔ آنلاین",
+      "usage": "link-only"
+    },
+    {
+      "id": "glosbe",
+      "name": "Glosbe — حافظهٔ ترجمهٔ گیلکی/انگلیسی",
+      "url": "https://glosbe.com/en/glk",
+      "license": "نامشخص / حافظهٔ ترجمه",
+      "language": "gilaki",
+      "coverage": "جمله‌های موازی",
+      "usage": "link-only"
+    },
+    {
+      "id": "asjp",
+      "name": "ASJP — فهرست واژگان مازندرانی",
+      "url": "https://asjp.clld.org/languages/MAZANDERANI",
+      "license": "CC BY 4.0",
+      "language": "tabari",
+      "coverage": "فهرست کوتاه پایه",
+      "usage": "reference",
+      "note": "برای مقایسهٔ آوایی، نه فرهنگ عمومی."
+    }
+  ]
+}

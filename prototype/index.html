@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>گیل تپ — نمونهٔ طراحی</title>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f2e8; --bg2:#eee7d8; --ink:#1d2a23; --muted:#6b7a70;
+  --green:#1e6b4f; --green2:#2b8a64; --gold:#b9791f; --card:#fffdf8;
+  --line:#e5dccb; --red:#b4432f; --amber:#a87516;
+  --shadow:0 24px 60px rgba(29,42,35,.22);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink);
+  background:
+    radial-gradient(900px 500px at 85% -10%, #dcecdf 0%, transparent 60%),
+    radial-gradient(700px 500px at 5% 110%, #f0e2c6 0%, transparent 60%),
+    #e9e2d4;
+  display:flex;align-items:center;justify-content:center;padding:34px 24px;min-height:100vh;
+}
+.stage{display:flex;gap:54px;align-items:center;justify-content:center;width:100%;max-width:1180px}
+.side{width:310px;flex:0 0 auto}
+.side h1{font-size:30px;margin:0 0 6px;letter-spacing:-.5px}
+.side h1 span{color:var(--green)}
+.side p{font-size:14px;line-height:1.9;color:#4d5a51;margin:0 0 18px}
+.jump{display:flex;flex-direction:column;gap:7px}
+.jump button{
+  text-align:right;background:rgba(255,253,248,.75);border:1px solid var(--line);
+  border-radius:12px;padding:9px 12px;font:inherit;font-size:13.5px;color:#33423a;
+  cursor:pointer;transition:.18s;display:flex;align-items:center;gap:8px
+}
+.jump button:hover{background:#fff;transform:translateX(-3px);border-color:#cfc3ab}
+.jump button b{width:20px;height:20px;border-radius:6px;background:#e8e0cf;display:grid;place-items:center;font-size:11px;color:#6b5b3c}
+.note{margin-top:18px;font-size:11.5px;line-height:1.85;color:#7b877f;border-top:1px dashed #cfc6b4;padding-top:12px}
+
+/* phone */
+.phone{
+  width:390px;height:812px;flex:0 0 auto;position:relative;overflow:hidden;
+  background:var(--bg);border-radius:46px;border:11px solid #17211c;box-shadow:var(--shadow);
+}
+.phone::after{content:"";position:absolute;inset:0;border-radius:35px;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.statusbar{position:absolute;top:0;left:0;right:0;height:38px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;font-size:12px;color:#33423a;font-weight:600;z-index:55;pointer-events:none}
+.statusbar .right{display:flex;gap:7px;align-items:center;opacity:.85}
+.bars{display:flex;gap:2px;align-items:flex-end}
+.bars i{width:3px;background:#33423a;border-radius:2px;display:block}
+.bat{width:20px;height:10px;border:1.5px solid #33423a;border-radius:3px;padding:1px;position:relative}
+.bat::after{content:"";position:absolute;left:-3px;top:2px;width:2px;height:4px;background:#33423a;border-radius:1px}
+.bat span{display:block;height:100%;width:72%;background:#33423a;border-radius:1px}
+.notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:104px;height:22px;background:#17211c;border-radius:20px;z-index:60}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;background:var(--bg);padding-top:38px}
+.screen.active{display:flex;animation:fade .22s ease}
+@keyframes fade{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
+
+.head{display:flex;align-items:center;gap:10px;padding:8px 16px 10px}
+.head .ttl{font-weight:800;font-size:16px}
+.head .sub{font-size:11px;color:var(--muted);margin-top:1px}
+.head .spacer{flex:1}
+.iconbtn{width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;cursor:pointer;transition:.15s;flex:0 0 auto}
+.iconbtn:hover{background:#fff;border-color:#d5c9b3}
+.iconbtn:active{transform:scale(.94)}
+.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(145deg,var(--green2),#14503b);color:#fdf8e9;display:grid;place-items:center;font-weight:800;font-size:19px;box-shadow:0 6px 14px rgba(30,107,79,.28)}
+.body{flex:1;overflow-y:auto;padding:2px 14px 96px;scrollbar-width:none}
+.body::-webkit-scrollbar{display:none}
+
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ic.sm{width:15px;height:15px}
+.ic.lg{width:24px;height:24px}
+
+/* search */
+.search{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:11px 13px;color:var(--muted);font-size:13.5px;margin-bottom:10px;box-shadow:0 2px 0 rgba(0,0,0,.02)}
+.chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:9px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{border:1px solid var(--line);background:rgba(255,253,248,.8);border-radius:999px;padding:6px 11px;font-size:11.5px;white-space:nowrap;color:#43524a;display:flex;gap:5px;align-items:center;cursor:pointer}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.abc{display:flex;gap:3px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none;font-size:11.5px;color:#7a877f;align-items:center}
+.abc::-webkit-scrollbar{display:none}
+.abc span{min-width:21px;text-align:center;padding:3px 2px;border-radius:6px}
+.abc span.on{background:#e0ecdf;color:var(--green);font-weight:700}
+
+.banner{display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#eaf3e9,#f7f2e2);border:1px solid #cfe2d2;border-radius:16px;padding:11px 13px;margin-bottom:12px;cursor:pointer}
+.banner .dot{width:8px;height:8px;border-radius:50%;background:var(--green2);box-shadow:0 0 0 4px rgba(43,138,100,.14)}
+.banner b{font-size:12.5px}
+.banner p{margin:1px 0 0;font-size:10.5px;color:#5c6a61}
+.banner .chev{margin-inline-start:auto;color:#7d8b82}
+
+.row{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:17px;padding:11px 12px;margin-bottom:9px;cursor:pointer;transition:.15s}
+.row:hover{border-color:#d3c7b1;transform:translateY(-1px);box-shadow:0 6px 14px rgba(29,42,35,.06)}
+.row .main{min-width:0;flex:1}
+.hw{font-weight:800;font-size:17px;letter-spacing:-.2px}
+.rom{font-family:'Courier New',monospace;font-size:10.5px;color:#93a096;letter-spacing:.4px}
+.gloss{font-size:11.5px;color:#5b6a61;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badge{font-size:9.5px;padding:2px 7px;border-radius:6px;background:#e7f0e6;color:#23674c;border:1px solid #cbe0ce}
+.badge.gold{background:#f7eeda;color:#8a611c;border-color:#e7d6b0}
+.badge.lang{background:var(--green);color:#fff;border-color:var(--green);font-weight:700}
+.badge.dial{background:#f2f6ee;color:#3c6149;border-color:#cfe0d2}
+.badge.reg{background:#f1ede4;color:#8a7856;border-color:#e3d9c6}
+.badge.mzn{background:#f7eeda;color:#8a611c;border-color:#e7d6b0}
+.badge.soft{background:#fffdf8;border-style:dashed;color:#8a968d}
+.tipcard{display:flex;gap:9px;align-items:flex-start;background:#fffdf4;border:1px dashed #e3d3a8;border-radius:14px;padding:10px 12px;margin-bottom:12px;font-size:11px;line-height:1.7;color:#6b5a2e}
+.tipcard b{color:#8a611c}
+.tipcard .x{margin-inline-start:auto;color:#b0a486;cursor:pointer;font-weight:700}
+.seg{display:flex;gap:7px;margin-bottom:12px}
+.seg-b{flex:1;text-align:center;border:1px solid var(--line);border-radius:11px;padding:9px;font-size:12px;color:#5b6a61;cursor:pointer;background:#fffefb}
+.seg-b.on{background:var(--green);border-color:var(--green);color:#fff;font-weight:700}
+.play{width:34px;height:34px;border-radius:50%;background:#eef4ec;border:1px solid #d8e5d8;display:grid;place-items:center;color:var(--green);flex:0 0 auto}
+
+/* entry */
+.entry-top{padding:9px 18px 14px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#f2f6ee,transparent)}
+.entry-hw{font-size:38px;font-weight:800;letter-spacing:-1px;line-height:1.35;margin-top:4px;white-space:nowrap;word-break:keep-all;overflow-wrap:normal;max-width:100%;overflow:hidden}
+.entry-rom{font-family:'Courier New',monospace;color:#7d8b82;font-size:13px;letter-spacing:1px;margin-top:2px}
+.sect{margin-top:16px}
+.sect h4{margin:0 0 7px;font-size:11px;color:#8a968d;font-weight:700;letter-spacing:.3px;display:flex;align-items:center;gap:6px}
+.sect h4::after{content:"";height:1px;background:var(--line);flex:1}
+.sense{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:11px 13px;margin-bottom:8px}
+.sense .n{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:6px;background:#e7f0e6;color:#22624a;font-size:10.5px;font-weight:700;margin-inline-end:6px}
+.sense .g{font-weight:700;font-size:14.5px}
+.sense .d{font-size:11.5px;color:#5f6e65;margin-top:4px;line-height:1.75}
+.ex{border-inline-start:2px solid #d8e5d8;padding-inline-start:9px;margin-top:8px;font-size:11.5px;color:#3d4c43;line-height:1.7}
+.ex em{display:block;color:#8a968d;font-style:normal;font-size:10.5px;margin-top:2px}
+.note-card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:11px 13px;font-size:11.8px;line-height:1.8;color:#4d5c53}
+.cert{display:inline-flex;align-items:center;gap:4px;background:#f7eeda;border:1px solid #e7d6b0;color:#8a611c;border-radius:6px;padding:2px 7px;font-size:9.5px;margin-bottom:6px}
+.src{display:flex;gap:10px;align-items:center;background:var(--card);border:1px dashed #d8cdb8;border-radius:15px;padding:10px 12px;font-size:11px;color:#5b6a61}
+.avatar{width:32px;height:32px;border-radius:50%;background:#e8e0cf;display:grid;place-items:center;color:#8a7856;font-size:13px;flex:0 0 auto}
+.other-dialect{display:flex;align-items:center;gap:9px;background:#f2f6ee;border:1px solid #d9e6d8;border-radius:14px;padding:9px 12px;margin-top:10px;font-size:11.5px}
+.mini{font-size:10px;color:#8a968d}
+.suggestion{display:flex;align-items:center;gap:9px;background:#fffdf4;border:1px dashed #e3d3a8;border-radius:14px;padding:9px 11px;font-size:11.5px;flex-wrap:wrap}
+.suggestion .s-main{flex:1;min-width:120px;line-height:1.7}
+.suggestion .mini{display:block;color:#8a7856}
+.mini-btn{border:1px solid var(--green);background:var(--green);color:#fff;border-radius:9px;padding:5px 10px;font:inherit;font-size:10.5px;font-weight:700;cursor:pointer}
+.mini-btn.ghost{background:transparent;color:#8a7856;border-color:#ddd0b4}
+.mini-btn:active{transform:scale(.95)}
+
+/* sheet */
+.screen.sheet{background:rgba(18,28,23,.42);padding-top:0;justify-content:flex-end}
+.sheet-backdrop{position:absolute;inset:0}
+.phone.sheetmode .statusbar{color:#f6f2e8}
+.phone.sheetmode .bars i{background:#f6f2e8}
+.phone.sheetmode .bat{border-color:#f6f2e8}
+.phone.sheetmode .bat::after,.phone.sheetmode .bat span{background:#f6f2e8}
+.sheet-body{position:relative;background:var(--card);border-radius:26px 26px 0 0;padding:10px 16px 22px;box-shadow:0 -14px 40px rgba(0,0,0,.18);animation:up .25s ease}
+@keyframes up{from{transform:translateY(40px);opacity:.5}to{transform:none;opacity:1}}
+.grab{width:36px;height:4px;background:#ddd3c0;border-radius:4px;margin:2px auto 14px}
+.sheet-body h3{margin:0 0 3px;font-size:16px;text-align:center}
+.sheet-body .lead{text-align:center;font-size:11px;color:var(--muted);margin:0 0 14px}
+.opt{display:flex;gap:11px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:16px;margin-bottom:9px;cursor:pointer;transition:.15s;background:#fffefb}
+.opt:hover{border-color:#cfc3ab;background:#fff}
+.opt .oic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto}
+.opt .oic.g{background:#e6f1e8;color:var(--green)}
+.opt .oic.b{background:#e8eef4;color:#315d7d}
+.opt .oic.n{background:#f2ece0;color:#8a7856}
+.opt b{font-size:13.5px}
+.opt span{display:block;font-size:10.5px;color:var(--muted);margin-top:2px}
+.opt .chev{margin-inline-start:auto;color:#b3bdb6}
+
+/* record */
+.rec-area{display:flex;flex-direction:column;align-items:center;padding:12px 0 4px}
+.wave{display:flex;align-items:center;gap:3.5px;height:64px;margin-bottom:8px}
+.wave i{width:4px;border-radius:4px;background:var(--green2);opacity:.85;animation:pu 1.1s ease-in-out infinite}
+@keyframes pu{0%,100%{transform:scaleY(.35);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+.timer{font-family:'Courier New',monospace;font-size:30px;font-weight:700;letter-spacing:2px}
+.rec-tag{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--red);margin-top:4px}
+.rec-dot{width:7px;height:7px;border-radius:50%;background:var(--red);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.steps{display:flex;gap:5px;justify-content:center;margin:16px 0 8px}
+.steps i{width:26px;height:4px;border-radius:4px;background:#e2d8c4}
+.steps i.on{background:var(--green2)}
+.prompt{text-align:center;font-size:13.5px;font-weight:700;margin:2px 0 0}
+.prompt-sub{text-align:center;font-size:10.5px;color:var(--muted);margin-top:5px;line-height:1.8}
+.transcript{background:var(--card);border:1px dashed #d8cdb8;border-radius:14px;padding:10px 12px;font-size:11.5px;color:#5b6a61;line-height:1.8;margin-top:14px}
+.transcript b{display:block;font-size:9.5px;color:#95a098;margin-bottom:3px;font-weight:600}
+.bigbtn{width:100%;border:none;border-radius:16px;padding:14px;font:inherit;font-weight:700;font-size:14px;background:var(--green);color:#fff;cursor:pointer;box-shadow:0 8px 20px rgba(30,107,79,.28);transition:.15s}
+.bigbtn:hover{background:#175a42}
+.bigbtn:active{transform:scale(.985)}
+.bigbtn.ghost{background:transparent;color:#5b6a61;box-shadow:none;border:1px solid var(--line);font-weight:600;font-size:12px;margin-top:8px}
+.two{display:flex;gap:8px}
+.sel{display:flex;gap:7px;padding:0 2px 4px}
+.sel .s{flex:1;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:8px 10px;font-size:11px;display:flex;align-items:center;justify-content:space-between;color:#43524a;cursor:pointer}
+
+/* draft */
+.note-top{background:linear-gradient(135deg,#eaf3e9,#f7f2e2);border:1px solid #cfe2d2;border-radius:13px;padding:9px 11px;font-size:10.5px;color:#4e6055;line-height:1.7;margin-bottom:11px;display:flex;gap:7px;align-items:flex-start}
+.card{border:1.5px solid var(--line);border-radius:15px;padding:10px 12px;margin-bottom:9px;background:#fffdf8}
+.card.ok{border-color:#c4dfcd;background:#fbfdf9}
+.card.warn{border-color:#ecd39a;background:#fffdf4}
+.card .ch{display:flex;align-items:center;gap:6px;margin-bottom:5px}
+.card .ch b{font-size:10.5px;color:#7d8b82;font-weight:700;letter-spacing:.2px}
+.card .ch .st{margin-inline-start:auto;display:flex;gap:4px}
+.st-b{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;border:1px solid transparent;cursor:pointer}
+.st-b.ok{color:#2b7a55;background:#e7f3ea}
+.st-b.warn{color:#a87516;background:#fbf0d8}
+.st-b.edit{color:#6b7a70;background:#f1ede4}
+.card .v{font-size:13.5px;font-weight:700}
+.card .v small{font-weight:400;font-size:10.5px;color:#8a968d;font-family:'Courier New',monospace}
+.card .q{font-size:10px;color:#9aa59d;margin-top:4px;border-inline-start:2px solid #e6ddcc;padding-inline-start:6px}
+.card .w{font-size:10.5px;color:#a87516;margin-top:5px;display:flex;gap:4px;align-items:center}
+
+/* form */
+.field{margin-bottom:11px}
+.f-label{font-size:10.5px;color:#8a968d;font-weight:700;margin:0 2px 5px;display:flex;align-items:center;gap:5px}
+.f-label .req{color:var(--red)}
+.f-input{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13px;color:#2f3d35;display:flex;align-items:center;gap:8px;min-height:43px}
+.f-input.multi{min-height:62px;align-items:flex-start;line-height:1.75}
+.f-input .ph{color:#a8b2ab}
+.f-input .caret{margin-inline-start:auto;color:#aab4ad;font-size:10px}
+.f-input.warn{border-color:#e7cf9b;background:#fffdf4}
+.f-row{display:flex;gap:8px}
+.f-row .f-input{flex:1;min-width:0}
+.f-add{font-size:11px;color:var(--green);margin-top:7px;display:inline-flex;gap:4px;align-items:center;cursor:pointer;font-weight:700}
+.tag-pill{display:inline-flex;align-items:center;gap:6px;background:#eaf1e7;border:1px solid #d5e2d2;color:#3c6149;border-radius:8px;padding:4px 8px;font-size:10.5px}
+.tag-pill b{font-weight:600;opacity:.55;cursor:pointer}
+.dialect-eq{border:1px dashed #d8cdb8;border-radius:12px;padding:9px 11px;font-size:11.5px;display:flex;align-items:center;gap:7px;margin-bottom:7px;background:#fffdf8}
+.dialect-eq .badge{flex:0 0 auto}
+.hist{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:11px;color:#5b6a61;display:flex;gap:8px;align-items:center}
+.dotv{width:7px;height:7px;border-radius:50%;background:var(--green2);flex:0 0 auto}
+.dotv.ai{background:#7a8fb8}
+
+/* settings */
+.set-row{display:flex;align-items:center;gap:10px;padding:11px 12px;background:var(--card);border:1px solid var(--line);border-radius:13px;margin-bottom:7px;font-size:12.5px;cursor:pointer}
+.set-row .val{margin-inline-start:auto;font-size:10.5px;color:#95a098;display:flex;align-items:center;gap:5px}
+.set-title{font-size:10.5px;color:#8a968d;font-weight:700;margin:14px 2px 6px;letter-spacing:.4px}
+.switch{width:34px;height:20px;border-radius:999px;background:#cfd8d2;position:relative;flex:0 0 auto}
+.switch::after{content:"";position:absolute;top:2px;right:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
+.switch.on{background:var(--green2)}
+.switch.on::after{right:16px}
+
+/* tabbar */
+.tabbar{position:absolute;bottom:0;left:0;right:0;height:74px;background:rgba(255,253,248,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-around;z-index:30;padding-bottom:6px}
+.tab{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9.5px;color:#9aa59d;cursor:pointer;width:74px;padding-top:8px}
+.tab.on{color:var(--green)}
+.tab .ic{width:21px;height:21px}
+.fab{width:54px;height:54px;border-radius:18px;background:linear-gradient(145deg,var(--green2),#15553f);color:#fff;display:grid;place-items:center;box-shadow:0 10px 22px rgba(30,107,79,.35);cursor:pointer;transform:translateY(-13px);border:none}
+.fab:active{transform:translateY(-13px) scale(.94)}
+.phone.flow .tabbar{display:none}
+
+@media (max-width:980px){
+  body{padding:16px;align-items:flex-start}
+  .stage{flex-direction:column;gap:18px}
+  .side{width:100%;max-width:390px}
+  .side h1{font-size:24px}
+  .jump{flex-direction:row;flex-wrap:wrap}
+  .jump button{flex:1 1 45%;font-size:12px}
+  .note{display:none}
+}
+@media (max-width:440px){
+  body{padding:0}
+  .side{display:none}
+  .phone{width:100vw;height:100vh;border-radius:0;border:0}
+  .phone::after{border-radius:0}
+  .notch{display:none}
+}
+</style>
+</head>
+<body>
+
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-leafwave" viewBox="0 0 48 48">
+    <path d="M24 6c9 6.2 14 13 14 20 0 8.8-6.3 15-14 15s-14-6.2-14-15c0-7 5-13.8 14-20z"/>
+    <path d="M14 28c3.2-2.3 6.5-2.3 10 0s6.8 2.3 10 0"/>
+    <path d="M16 34c2.6-1.8 5.3-1.8 8 0s5.4 1.8 8 0"/>
+    <path d="M18.5 40c1.8-1.2 3.7-1.2 5.5 0s3.7 1.2 5.5 0"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2 2 2 0 1 1-4 0 1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15a2 2 0 1 1 0-4 1.7 1.7 0 0 0 1.4-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 4.6a2 2 0 1 1 4 0 1.7 1.7 0 0 0 2.9 1.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 11a2 2 0 1 1 0 4z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m14 6 4 4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19z"/><path d="M12 9v5M12 17.2v.1"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 5.5v15"/><path d="M8.5 7.5h7M8.5 10.5h5"/></symbol>
+  <symbol id="i-spk" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 8.5a5 5 0 0 1 0 7"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M17 6l2 2M14 9l2 2"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/></symbol>
+  <symbol id="i-plusbox" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M12 8.5v7M8.5 12h7"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="13" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6.5 9.5 4h5L16 6.5"/></symbol>
+</svg>
+
+<div class="stage">
+  <aside class="side">
+    <h1>گیل <span>تپ</span></h1>
+    <p>نمونهٔ قابل‌کلیک طراحی. روی هر بخش ضربه بزنید تا جریان ثبت واژه با صدا را ببینید.</p>
+    <div class="jump">
+      <button data-go="home"><b>۱</b> فهرست واژه‌ها</button>
+      <button data-go="entry"><b>۲</b> صفحهٔ واژه</button>
+      <button data-go="capture"><b>۳</b> انتخاب روش ثبت</button>
+      <button data-go="record"><b>۴</b> ضبط صدا</button>
+      <button data-go="draft"><b>۵</b> بازبینی پیش‌نویس</button>
+      <button data-go="edit"><b>۶</b> ویرایش واژه</button>
+      <button data-go="settings"><b>۷</b> تنظیمات</button>
+      <button data-go="adddialect"><b>۸</b> افزودن گویش</button>
+    </div>
+    <div class="note">
+      ۳۶ واژهٔ دوهزاری از فهرست شما وارد شد. دو زبان داریم — گیلکی و طبری — و گویش‌ها زیر هر زبان قابل افزودن‌اند.<br>
+      نسخهٔ نهایی: Kotlin + Jetpack Compose، راست‌به‌چپ و کاملاً آفلاین.
+    </div>
+  </aside>
+
+  <div class="phone" id="phone">
+    <div class="notch"></div>
+    <div class="statusbar">
+      <span>۹:۴۱</span>
+      <span class="right">
+        <span class="bars"><i style="height:4px"></i><i style="height:6px"></i><i style="height:8px"></i><i style="height:10px"></i></span>
+        <span class="bat"><span></span></span>
+      </span>
+    </div>
+
+    <!-- ============ HOME ============ -->
+    <section class="screen active" id="home">
+      <div class="head">
+        <div class="logo"><svg class="ic" style="width:23px;height:23px;stroke-width:2.1"><use href="#i-leafwave"/></svg></div>
+        <div>
+          <div class="ttl">گیل تپ</div>
+          <div class="sub">فرهنگ گیلکی · طبری</div>
+        </div>
+        <div class="spacer"></div>
+        <div class="iconbtn" data-go="settings"><svg class="ic"><use href="#i-gear"/></svg></div>
+      </div>
+      <div class="body">
+        <div class="search"><svg class="ic sm"><use href="#i-search"/></svg> جستجوی واژه، معنی یا آوانگاری…</div>
+        <div class="chips">
+          <div class="chip on">همه</div>
+          <div class="chip">گیلکی</div>
+          <div class="chip">طبری</div>
+          <div class="chip">دوهزاری ▾</div>
+          <div class="chip" data-go="adddialect">+ گویش</div>
+          <div class="chip">موضوع ▾</div>
+        </div>
+        <div class="abc">
+          <span class="on">ا</span><span>ب</span><span>پ</span><span>ت</span><span>ث</span><span>ج</span><span>چ</span><span>ح</span><span>خ</span><span>د</span><span>ذ</span><span>ر</span><span>ز</span><span>ژ</span><span>س</span><span>ش</span><span>ص</span><span>ض</span><span>ط</span><span>ظ</span><span>ع</span><span>غ</span><span>ف</span><span>ق</span><span>ک</span><span>گ</span><span>ل</span><span>م</span><span>ن</span><span>و</span><span>ه</span><span>ی</span>
+        </div>
+
+        <div class="banner" data-go="draft">
+          <div class="dot"></div>
+          <div>
+            <b>۱۲ واژهٔ ناتمام</b>
+            <p>تلفظ و مثال این واژه‌ها هنوز ثبت نشده</p>
+          </div>
+          <svg class="ic sm chev"><use href="#i-chev"/></svg>
+        </div>
+
+        <div class="tipcard" id="tipcard">
+          <svg class="ic sm" style="flex:0 0 auto;margin-top:2px"><use href="#i-info"/></svg>
+          <div>
+            <b>قالب افزودن سریع</b><br>
+            واژه | معنی | مقوله | برچسب — یک خط بنویسید، اپ خودش فیلدها را پر می‌کند.
+          </div>
+          <span class="x" onclick="document.getElementById('tipcard').remove()">✕</span>
+        </div>
+
+        <div class="row" data-go="entry">
+          <div class="main">
+            <div style="display:flex;align-items:baseline;gap:8px"><span class="hw">پیجه</span><span class="rom">pije</span></div>
+            <div class="gloss">علف مناسب برای چریدن</div>
+            <div style="display:flex;gap:5px;margin-top:5px;flex-wrap:wrap"><span class="badge lang">گیلکی</span><span class="badge dial">دوهزاری</span><span class="badge reg">دوهزار</span><span class="badge" style="background:#fbf0d8;color:#8a611c;border-color:#e7d6b0">تلفظ؟</span></div>
+          </div>
+          <div class="play"><svg class="ic sm"><use href="#i-play"/></svg></div>
+        </div>
+
+        <div class="row" data-go="entry">
+          <div class="main">
+            <div style="display:flex;align-items:baseline;gap:8px"><span class="hw">شاو</span><span class="rom">šav</span></div>
+            <div class="gloss">شب</div>
+            <div style="display:flex;gap:5px;margin-top:5px;flex-wrap:wrap"><span class="badge lang">گیلکی</span><span class="badge dial">دوهزاری</span><span class="badge mzn">طبری ≈ شو</span><span class="badge reg">زمان</span></div>
+          </div>
+          <div class="play"><svg class="ic sm"><use href="#i-play"/></svg></div>
+        </div>
+
+        <div class="row" data-go="entry">
+          <div class="main">
+            <div style="display:flex;align-items:baseline;gap:8px"><span class="hw">سَفه</span><span class="rom">safe</span></div>
+            <div class="gloss">سبد حصیری کوله‌ای برای بار سنگین</div>
+            <div style="display:flex;gap:5px;margin-top:5px"><span class="badge lang">گیلکی</span><span class="badge dial">دوهزاری</span><span class="badge reg">ابزار</span></div>
+          </div>
+          <div class="play"><svg class="ic sm"><use href="#i-play"/></svg></div>
+        </div>
+
+        <div class="row" data-go="entry">
+          <div class="main">
+            <div style="display:flex;align-items:baseline;gap:8px"><span class="hw">وِیلَک</span><span class="rom">vilek</span></div>
+            <div class="gloss">رهایش کن / ولش کن</div>
+            <div style="display:flex;gap:5px;margin-top:5px"><span class="badge lang">گیلکی</span><span class="badge dial">دوهزاری</span><span class="badge reg">فعل</span></div>
+          </div>
+          <div class="play"><svg class="ic sm"><use href="#i-play"/></svg></div>
+        </div>
+
+        <div class="row" data-go="entry">
+          <div class="main">
+            <div style="display:flex;align-items:baseline;gap:8px"><span class="hw">وَشنا</span><span class="rom">vešnā</span></div>
+            <div class="gloss">گرسنه</div>
+            <div style="display:flex;gap:5px;margin-top:5px"><span class="badge lang">گیلکی</span><span class="badge dial">دوهزاری</span><span class="badge reg">صفت</span></div>
+          </div>
+          <div class="play"><svg class="ic sm"><use href="#i-play"/></svg></div>
+        </div>
+
+        <div class="row" data-go="entry">
+          <div class="main">
+            <div style="display:flex;align-items:baseline;gap:8px"><span class="hw">واش</span><span class="rom">vāš</span></div>
+            <div class="gloss">علف مناسب برای چیدن</div>
+            <div style="display:flex;gap:5px;margin-top:5px;flex-wrap:wrap"><span class="badge lang">گیلکی</span><span class="badge dial">دوهزاری</span><span class="badge mzn">طبری ≈ واش</span></div>
+          </div>
+          <div class="play"><svg class="ic sm"><use href="#i-play"/></svg></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab on"><svg class="ic"><use href="#i-book"/></svg>فرهنگ</div>
+        <button class="fab" data-go="capture"><svg class="ic lg"><use href="#i-plus"/></svg></button>
+        <div class="tab" data-go="settings"><svg class="ic"><use href="#i-gear"/></svg>تنظیمات</div>
+      </div>
+    </section>
+
+    <!-- ============ ENTRY ============ -->
+    <section class="screen" id="entry">
+      <div class="head">
+        <div class="iconbtn" data-go="home"><svg class="ic"><use href="#i-back"/></svg></div>
+        <div class="ttl">واژه</div>
+        <div class="spacer"></div>
+        <div class="iconbtn" data-go="edit"><svg class="ic"><use href="#i-edit"/></svg></div>
+      </div>
+      <div class="body" style="padding-bottom:24px">
+        <div class="entry-top">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="flex:1">
+              <div class="entry-hw">پیجه</div>
+              <div class="entry-rom">pije</div>
+            </div>
+            <div class="play" style="width:46px;height:46px"><svg class="ic"><use href="#i-play"/></svg></div>
+          </div>
+          <div style="display:flex;gap:5px;margin-top:10px;flex-wrap:wrap">
+            <span class="badge lang">گیلکی</span>
+            <span class="badge dial">دوهزاری</span>
+            <span class="badge reg">دوهزار</span>
+            <span class="badge reg">اسم</span>
+            <span class="badge" style="background:#fbf0d8;color:#8a611c;border-color:#e7d6b0">⚠ آوانگاری تقریبی</span>
+          </div>
+        </div>
+
+        <div class="sect">
+          <h4>معنی</h4>
+          <div class="sense">
+            <div><span class="n">۱</span><span class="g">علف مناسب برای چریدن</span></div>
+            <div class="d">علفی که دام مستقیم از روی زمین می‌چرد؛ در برابر «واش» که برای چیدن مناسب است.</div>
+            <div class="ex" style="border-color:#e7cf9b">
+              <span style="color:#8a611c">⚠ هنوز مثال و صدای نمونه ندارد</span>
+              <em><span data-go="edit" style="color:var(--green);cursor:pointer;font-weight:700">افزودن مثال</span></em>
+            </div>
+          </div>
+        </div>
+
+        <div class="sect">
+          <h4>کاربرد</h4>
+          <div class="note-card">
+            با «واش» فرق دارد؛ «پیجه» علفی است که برای چریدن مناسب است، «واش» برای چیدن.
+            <div class="mini" style="margin-top:5px">بر اساس توضیح ثبت‌کننده</div>
+          </div>
+        </div>
+
+        <div class="sect">
+          <h4>معادل گویشی/زبانی · اختیاری</h4>
+          <div id="equivList">
+            <div class="other-dialect">
+              <span class="badge dial">گیلکی · رشت</span>
+              <b>واش</b><span class="rom">vāš</span>
+              <span class="mini" style="margin-inline-start:auto">گزارش‌شده</span>
+            </div>
+          </div>
+          <div class="other-dialect" style="background:#fffdf8;border-style:dashed;color:#8a968d;cursor:pointer" data-go="edit">
+            <svg class="ic sm"><use href="#i-plus"/></svg> افزودن معادل طبری یا گویش دیگر
+          </div>
+        </div>
+
+        <div class="sect" id="suggestionSect">
+          <h4>پیشنهاد از منابع · تأییدنشده</h4>
+          <div class="suggestion">
+            <span class="badge mzn">تأییدنشده</span>
+            <div class="s-main">
+              <div><b>طبری · ساری:</b> شو <span class="rom">šu</span></div>
+              <span class="mini">ویکی‌واژه مازندرانی · CC BY-SA 3.0</span>
+            </div>
+            <button class="mini-btn" onclick="approveSuggestion(this)">تأیید</button>
+            <button class="mini-btn ghost" onclick="rejectSuggestion(this)">رد</button>
+          </div>
+        </div>
+
+        <div class="sect">
+          <h4>ریشه‌شناسی</h4>
+          <div class="note-card"><span style="color:#9aa59d">ثبت نشده — این فیلد اختیاری است.</span></div>
+        </div>
+
+        <div class="sect">
+          <h4>منبع</h4>
+          <div class="src">
+            <div class="avatar">د</div>
+            <div>
+              <b>گویشور دوهزاری</b> · دوهزار<br>
+              <span class="mini">ثبت اولیه · ۲۱ آذر ۱۴۰۵ · رضایت ثبت نشده ⚠</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sect">
+          <h4>تاریخچه</h4>
+          <div class="hist"><span class="dotv"></span> نسخهٔ ۱ — ایجاد واژه <span class="mini" style="margin-inline-start:auto">امروز</span></div>
+        </div>
+
+        <div style="display:flex;gap:8px;margin-top:14px">
+          <button class="bigbtn" style="padding:11px" data-go="edit">ویرایش</button>
+          <button class="bigbtn ghost" style="margin:0;flex:1;padding:11px" data-go="home">اشتراک</button>
+        </div>
+        <div style="text-align:center;margin-top:10px"><span class="mini">هر ویرایش، نسخهٔ جدید می‌سازد و قابل بازگردانی است</span></div>
+      </div>
+    </section>
+
+    <!-- ============ EDIT ============ -->
+    <section class="screen" id="edit">
+      <div class="head">
+        <div class="iconbtn" data-go="entry"><svg class="ic"><use href="#i-back"/></svg></div>
+        <div>
+          <div class="ttl">ویرایش پیجه</div>
+          <div class="sub">نسخهٔ ۱ · هر ذخیره نسخهٔ تازه می‌سازد</div>
+        </div>
+        <div class="spacer"></div>
+        <button class="bigbtn" style="width:auto;padding:9px 15px;font-size:12px;border-radius:12px" data-go="entry">ذخیره</button>
+      </div>
+      <div class="body">
+        <div class="field">
+          <div class="f-label">سرشناسه <span class="req">*</span></div>
+          <div class="f-input">پیجه</div>
+        </div>
+
+        <div class="f-row">
+          <div class="field" style="flex:1">
+            <div class="f-label">آوانگاری لاتین</div>
+            <div class="f-input warn">pije <span class="caret">⚠</span></div>
+          </div>
+          <div class="field" style="flex:1">
+            <div class="f-label">مقوله</div>
+            <div class="f-input">اسم <span class="caret">▾</span></div>
+          </div>
+        </div>
+
+        <div class="f-row">
+          <div class="field" style="flex:1">
+            <div class="f-label">زبان <span style="font-weight:400;color:#a8b2ab">(از گویش)</span></div>
+            <div class="f-input" style="background:#f5f7f3;color:#5b6a61">گیلکی</div>
+          </div>
+          <div class="field" style="flex:1">
+            <div class="f-label">گویش</div>
+            <div class="f-input"><span id="dialectField">دوهزاری</span> <span class="caret">▾</span></div>
+          </div>
+        </div>
+
+        <div class="f-row">
+          <div class="field" style="flex:1">
+            <div class="f-label">منطقه</div>
+            <div class="f-input">دوهزار</div>
+          </div>
+          <div class="field" style="flex:0 0 auto;display:flex;align-items:flex-end">
+            <div class="f-input" data-go="adddialect" style="cursor:pointer;color:var(--green);font-weight:700;padding-inline:12px">+ گویش</div>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="f-label">معنی فارسی <span class="req">*</span></div>
+          <div class="f-input">علف مناسب برای چریدن</div>
+        </div>
+
+        <div class="field">
+          <div class="f-label">توضیح و کاربرد</div>
+          <div class="f-input multi">علفی که دام مستقیم از روی زمین می‌چرد؛ با «واش» فرق دارد.</div>
+        </div>
+
+        <div class="field">
+          <div class="f-label">مثال <span style="font-weight:400;color:#a8b2ab">گویشی + ترجمه</span></div>
+          <div class="f-input multi"><span class="ph">هنوز مثال ندارد — بنویسید یا ضبط کنید</span></div>
+          <div class="f-add"><svg class="ic" style="width:13px;height:13px"><use href="#i-mic"/></svg> ضبط مثال با صدا</div>
+        </div>
+
+        <div class="f-label" style="margin-top:16px">صرف و جمع <span style="font-weight:400;color:#a8b2ab">(اختیاری)</span></div>
+        <div class="f-row">
+          <div class="field" style="flex:1">
+            <div class="f-label">جمع</div>
+            <div class="f-input"><span class="ph">—</span></div>
+          </div>
+          <div class="field" style="flex:1">
+            <div class="f-label">مصدر / امر</div>
+            <div class="f-input"><span class="ph">—</span></div>
+          </div>
+        </div>
+
+        <div class="f-label" style="margin-top:16px">معادل گویشی یا زبانی <span style="font-weight:400;color:#a8b2ab">(اختیاری — می‌تواند خالی بماند)</span></div>
+        <div class="dialect-eq">
+          <span class="badge dial">گیلکی · رشت</span><b>واش</b><span class="rom">vāš</span>
+          <span class="mini" style="margin-inline-start:auto">گزارش‌شده</span>
+        </div>
+        <div class="dialect-eq">
+          <span class="badge mzn">طبری · ساری</span><span class="ph">— ثبت نشده</span>
+          <span class="mini" style="margin-inline-start:auto">+ افزودن</span>
+        </div>
+        <div class="f-add" data-go="adddialect" style="cursor:pointer">+ افزودن گویش یا زبان</div>
+
+        <div class="f-label" style="margin-top:16px">برچسب‌ها</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <span class="tag-pill">دام <b>✕</b></span>
+          <span class="tag-pill">طبیعت <b>✕</b></span>
+          <span class="tag-pill" style="background:#fffdf8;border-style:dashed;color:#8a968d">+ برچسب</span>
+        </div>
+
+        <div class="field" style="margin-top:14px">
+          <div class="f-label">وضعیت</div>
+          <div class="f-input">پیش‌نویس <span class="caret">▾</span></div>
+        </div>
+
+        <div class="hist"><span class="dotv"></span> نسخهٔ ۱ — ایجاد واژه <span class="mini" style="margin-inline-start:auto">امروز</span></div>
+
+        <div style="display:flex;gap:8px;margin-top:14px">
+          <button class="bigbtn" data-go="entry">ذخیره و ساخت نسخه</button>
+          <button class="bigbtn ghost" style="margin:0;flex:0 0 auto;padding:11px 14px" data-go="entry">انصراف</button>
+        </div>
+        <div style="text-align:center;margin-top:10px"><span class="mini">پس از ذخیره می‌توانید از تاریخچه بازگردانی کنید</span></div>
+      </div>
+    </section>
+
+    <!-- ============ ADD DIALECT SHEET ============ -->
+    <section class="screen sheet" id="adddialect">
+      <div class="sheet-backdrop" data-go="edit"></div>
+      <div class="sheet-body">
+        <div class="grab"></div>
+        <h3>افزودن گویش</h3>
+        <p class="lead">گویش تازه زیر کدام زبان ثبت شود؟</p>
+
+        <div class="seg">
+          <div class="seg-b on" onclick="pickLang(this)">گیلکی</div>
+          <div class="seg-b" onclick="pickLang(this)">طبری</div>
+        </div>
+
+        <div class="f-label">نام گویش</div>
+        <div class="f-input" id="newDialectName">دوهزار بالا</div>
+
+        <div class="f-label" style="margin-top:10px">منطقه</div>
+        <div class="f-input">دوهزار</div>
+
+        <div class="tipcard" style="margin-top:12px">
+          <svg class="ic sm" style="flex:0 0 auto;margin-top:2px"><use href="#i-info"/></svg>
+          <div>گویش تازه با نشان «سفارشی» ذخیره می‌شود. گویش‌های پیش‌فرض حذف نمی‌شوند، فقط بایگانی.</div>
+        </div>
+
+        <button class="bigbtn" onclick="addDialect()">افزودن و انتخاب</button>
+        <div style="text-align:center;margin-top:9px"><span class="mini" data-go="edit" style="cursor:pointer">انصراف</span></div>
+      </div>
+    </section>
+
+    <!-- ============ CAPTURE SHEET ============ -->
+    <section class="screen sheet" id="capture">
+      <div class="sheet-backdrop" data-go="home"></div>
+      <div class="sheet-body">
+        <div class="grab"></div>
+        <h3>ثبت واژهٔ تازه</h3>
+        <p class="lead">سریع‌ترین راه را انتخاب کنید</p>
+
+        <div class="opt" data-go="record">
+          <div class="oic g"><svg class="ic lg"><use href="#i-mic"/></svg></div>
+          <div><b>می‌گویم</b><span>تلفظ، معنی و کاربرد را به صدا بگو</span></div>
+          <svg class="ic sm chev"><use href="#i-chev"/></svg>
+        </div>
+
+        <div class="opt" data-go="draft">
+          <div class="oic b"><svg class="ic lg"><use href="#i-edit"/></svg></div>
+          <div><b>می‌نویسم</b><span>فرم کوتاه دستی، با پیشنهاد هوشمند</span></div>
+          <svg class="ic sm chev"><use href="#i-chev"/></svg>
+        </div>
+
+        <div class="opt">
+          <div class="oic n"><svg class="ic lg"><use href="#i-cam"/></svg></div>
+          <div><b>از تصویر یا کاغذ</b><span>به‌زودی — خواندن دست‌نویس</span></div>
+          <svg class="ic sm chev"><use href="#i-chev"/></svg>
+        </div>
+
+        <div class="tipcard" style="margin-top:2px">
+          <svg class="ic sm" style="flex:0 0 auto;margin-top:2px"><use href="#i-info"/></svg>
+          <div><b>قالب سریع:</b> واژه | معنی | مقوله | برچسب — یک خط کافی است.</div>
+        </div>
+
+        <div style="margin-top:4px;text-align:center">
+          <span class="mini" data-go="home" style="cursor:pointer">انصراف</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RECORD ============ -->
+    <section class="screen" id="record">
+      <div class="head">
+        <div class="iconbtn" data-go="capture"><svg class="ic"><use href="#i-back"/></svg></div>
+        <div class="ttl">ضبط واژه</div>
+        <div class="spacer"></div>
+        <div class="iconbtn" title="راهنما"><svg class="ic"><use href="#i-info"/></svg></div>
+      </div>
+      <div class="body">
+        <div class="sel">
+          <div class="s">دوهزاری <span style="color:#aab4ad">▾</span></div>
+          <div class="s">دوهزار <span style="color:#aab4ad">▾</span></div>
+        </div>
+
+        <div class="rec-area">
+          <div class="wave">
+            <i style="height:22%;animation-delay:.0s"></i><i style="height:44%;animation-delay:.1s"></i>
+            <i style="height:68%;animation-delay:.2s"></i><i style="height:36%;animation-delay:.3s"></i>
+            <i style="height:84%;animation-delay:.15s"></i><i style="height:52%;animation-delay:.25s"></i>
+            <i style="height:96%;animation-delay:.05s"></i><i style="height:40%;animation-delay:.35s"></i>
+            <i style="height:72%;animation-delay:.2s"></i><i style="height:30%;animation-delay:.4s"></i>
+            <i style="height:60%;animation-delay:.12s"></i><i style="height:88%;animation-delay:.28s"></i>
+            <i style="height:46%;animation-delay:.18s"></i><i style="height:64%;animation-delay:.38s"></i>
+            <i style="height:26%;animation-delay:.08s"></i><i style="height:58%;animation-delay:.32s"></i>
+          </div>
+          <div class="timer">00:23</div>
+          <div class="rec-tag"><span class="rec-dot"></span> در حال ضبط</div>
+        </div>
+
+        <div class="steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+        <div class="prompt">کجا و چه کسی این را می‌گوید؟</div>
+        <div class="prompt-sub">مثلاً «تو دوهزار، بیشتر پیرمردها»</div>
+
+        <div class="transcript">
+          <b>متن تا اینجا</b>
+          این واژه یعنی علف تازه که گوسفند از زمین می‌چرد… تو دوهزار بیشتر می‌گن…
+        </div>
+
+        <div style="margin-top:16px">
+          <button class="bigbtn" data-go="draft">پایان و ساخت واژه</button>
+          <button class="bigbtn ghost" data-go="home">پایان بدون هوش مصنوعی</button>
+        </div>
+        <div style="text-align:center;margin-top:10px"><span class="mini">فایل صوتی روی گوشی شما می‌ماند</span></div>
+      </div>
+    </section>
+
+    <!-- ============ DRAFT ============ -->
+    <section class="screen" id="draft">
+      <div class="head">
+        <div class="iconbtn" data-go="record"><svg class="ic"><use href="#i-back"/></svg></div>
+        <div>
+          <div class="ttl">بازبینی واژه</div>
+          <div class="sub">ساخته‌شده از ۲۳ ثانیه صدای شما</div>
+        </div>
+        <div class="spacer"></div>
+        <button class="bigbtn" style="width:auto;padding:9px 15px;font-size:12px;border-radius:12px" data-go="home">ذخیره</button>
+      </div>
+      <div class="body">
+        <div class="note-top">
+          <svg class="ic sm" style="margin-top:1px;color:#2b7a55;flex:0 0 auto"><use href="#i-info"/></svg>
+          <div>هر کارت را بررسی کنید. سبز یعنی مطمئن، کهربایی یعنی خودتان تأیید کنید. هیچ فیلدی بدون تأیید شما قطعی نمی‌شود.</div>
+        </div>
+
+        <div class="card ok">
+          <div class="ch"><b>سرشناسه</b>
+            <div class="st"><div class="st-b ok"><svg class="ic" style="width:14px;height:14px"><use href="#i-check"/></svg></div><div class="st-b edit"><svg class="ic" style="width:13px;height:13px"><use href="#i-edit"/></svg></div></div>
+          </div>
+          <div class="v">پیجه <small>pije</small></div>
+          <div class="q">«…این واژه یعنی علف تازه که گوسفند از زمین می‌چرد» — ۰:۰۳</div>
+        </div>
+
+        <div class="card ok">
+          <div class="ch"><b>معنی ۱ · مقوله</b>
+            <div class="st"><div class="st-b ok"><svg class="ic" style="width:14px;height:14px"><use href="#i-check"/></svg></div><div class="st-b edit"><svg class="ic" style="width:13px;height:13px"><use href="#i-edit"/></svg></div></div>
+          </div>
+          <div class="v">علف تازه <small style="font-family:inherit">· اسم</small></div>
+          <div class="q">«…علف تازه که گوسفند از زمین می‌چرد» — ۰:۰۵</div>
+        </div>
+
+        <div class="card warn">
+          <div class="ch"><b>مثال</b>
+            <div class="st"><div class="st-b warn"><svg class="ic" style="width:14px;height:14px"><use href="#i-alert"/></svg></div><div class="st-b edit"><svg class="ic" style="width:13px;height:13px"><use href="#i-edit"/></svg></div></div>
+          </div>
+          <div class="v" style="font-size:12.5px;color:#8a968d">در صدای شما مثالی گفته نشد</div>
+          <div class="w"><svg class="ic" style="width:12px;height:12px"><use href="#i-alert"/></svg> یک جملهٔ نمونه با ترجمه اضافه کنید.</div>
+        </div>
+
+        <div class="card ok">
+          <div class="ch"><b>معادل گویشی (اختیاری)</b>
+            <div class="st"><div class="st-b ok"><svg class="ic" style="width:14px;height:14px"><use href="#i-check"/></svg></div><div class="st-b edit"><svg class="ic" style="width:13px;height:13px"><use href="#i-edit"/></svg></div></div>
+          </div>
+          <div class="v">گیلکی: واش <small>vāš</small></div>
+          <div class="q">«…تو گیلکی می‌گن واش» — ۰:۱۸ · وضعیت: گزارش‌شده</div>
+        </div>
+
+        <div class="card warn">
+          <div class="ch"><b>ریشه‌شناسی</b>
+            <div class="st"><div class="st-b warn"><svg class="ic" style="width:14px;height:14px"><use href="#i-alert"/></svg></div><div class="st-b edit"><svg class="ic" style="width:13px;height:13px"><use href="#i-edit"/></svg></div></div>
+          </div>
+          <div class="v" style="font-size:12.5px">ثبت نشد</div>
+          <div class="w"><svg class="ic" style="width:12px;height:12px"><use href="#i-alert"/></svg> در یادداشت شما شاهدی نیامده است.</div>
+        </div>
+
+        <div class="card ok">
+          <div class="ch"><b>گویش و منطقه</b>
+            <div class="st"><div class="st-b ok"><svg class="ic" style="width:14px;height:14px"><use href="#i-check"/></svg></div></div>
+          </div>
+          <div class="v">گیلکی · دوهزاری · دوهزار</div>
+        </div>
+
+        <div style="display:flex;gap:8px;margin-top:12px">
+          <button class="bigbtn ghost" style="margin:0;flex:1" data-go="record">شنیدن دوبارهٔ صدا</button>
+          <button class="bigbtn" style="flex:1.2" data-go="home">ذخیرهٔ واژه</button>
+        </div>
+        <div style="text-align:center;margin-top:10px"><span class="mini">فایل صوتی خام برای بازبینی بعدی نگه داشته می‌شود</span></div>
+      </div>
+    </section>
+
+    <!-- ============ SETTINGS ============ -->
+    <section class="screen" id="settings">
+      <div class="head">
+        <div class="iconbtn" data-go="home"><svg class="ic"><use href="#i-back"/></svg></div>
+        <div class="ttl">تنظیمات</div>
+        <div class="spacer"></div>
+      </div>
+      <div class="body">
+        <div class="set-title">دستیار هوشمند</div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-key"/></svg> کلید API <span class="val">وارد نشده <svg class="ic" style="width:13px;height:13px"><use href="#i-chev"/></svg></span></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-mic"/></svg> ارسال متن به سرور <div class="spacer" style="flex:1"></div><div class="switch on"></div></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-info"/></svg> مصرف این ماه <span class="val">۱۲٬۴۰۰ توکن</span></div>
+
+        <div class="set-title">نمایش</div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-book"/></svg> اندازهٔ فونت <span class="val">متوسط</span></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-moon"/></svg> حالت شب <div class="spacer" style="flex:1"></div><div class="switch"></div></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-spk"/></svg> پخش خودکار تلفظ <div class="spacer" style="flex:1"></div><div class="switch"></div></div>
+
+        <div class="set-title">زبان و گویش</div>
+        <div class="set-row" data-go="adddialect"><svg class="ic sm"><use href="#i-plus"/></svg> افزودن گویش تازه <span class="val">گیلکی / طبری <svg class="ic" style="width:13px;height:13px"><use href="#i-chev"/></svg></span></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-book"/></svg> زبان‌ها و گویش‌ها <span class="val">۲ زبان · ۱۰ گویش</span></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-info"/></svg> نمایش قالب افزودن سریع <div class="spacer" style="flex:1"></div><div class="switch on"></div></div>
+
+        <div class="set-title">داده‌ها</div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-plusbox"/></svg> ورود واژه‌های اولیه <span class="val">۳۶ واژه <svg class="ic" style="width:13px;height:13px"><use href="#i-chev"/></svg></span></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-download"/></svg> پشتیبان‌گیری (ZIP) <span class="val">۳۶ واژه</span></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-download"/></svg> خروجی CSV / JSON / PDF <span class="val"><svg class="ic" style="width:13px;height:13px"><use href="#i-chev"/></svg></span></div>
+
+        <div class="set-title">منابع</div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-info"/></svg> واژه‌نامه‌های آنلاین <span class="val">gilaki.app، tabari-dic <svg class="ic" style="width:13px;height:13px"><use href="#i-chev"/></svg></span></div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-info"/></svg> مجوز دادهٔ مرجع <span class="val">CC BY-SA 3.0</span></div>
+
+        <div class="set-title">درباره</div>
+        <div class="set-row"><svg class="ic sm"><use href="#i-info"/></svg> حریم خصوصی و رضایت‌نامه <span class="val">نسخهٔ ۱٫۰</span></div>
+      </div>
+      <div class="tabbar">
+        <div class="tab" data-go="home"><svg class="ic"><use href="#i-book"/></svg>فرهنگ</div>
+        <button class="fab" data-go="capture"><svg class="ic lg"><use href="#i-plus"/></svg></button>
+        <div class="tab on"><svg class="ic"><use href="#i-gear"/></svg>تنظیمات</div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script>
+const phone = document.getElementById('phone');
+const flowScreens = new Set(['capture','record','entry','edit','adddialect']);
+function go(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('active', s.id===id));
+  phone.classList.toggle('flow', flowScreens.has(id));
+  phone.classList.toggle('sheetmode', id==='capture'||id==='adddialect');
+  const body = document.querySelector('#'+id+' .body');
+  if(body) body.scrollTop = 0;
+}
+function pickLang(el){
+  el.parentElement.querySelectorAll('.seg-b').forEach(x=>x.classList.remove('on'));
+  el.classList.add('on');
+}
+function addDialect(){
+  const name = (document.getElementById('newDialectName').textContent||'').trim() || 'گویش تازه';
+  const f = document.getElementById('dialectField');
+  if(f){
+    f.textContent = name;
+    f.style.color = 'var(--green)';
+    f.style.fontWeight = '700';
+  }
+  go('edit');
+}
+function approveSuggestion(btn){
+  const card = btn.closest('.suggestion');
+  const list = document.getElementById('equivList');
+  const row = document.createElement('div');
+  row.className = 'other-dialect';
+  row.innerHTML = '<span class="badge mzn">طبری · ساری</span><b>شو</b><span class="rom">šu</span>'
+    + '<span class="mini" style="margin-inline-start:auto;color:var(--green);font-weight:700">تأییدشده</span>';
+  list.appendChild(row);
+  card.parentElement.remove();
+}
+function rejectSuggestion(btn){
+  btn.closest('.sect').remove();
+}
+document.addEventListener('click', e=>{
+  const t = e.target.closest('[data-go]');
+  if(!t) return;
+  e.preventDefault();
+  go(t.dataset.go);
+});
+document.addEventListener('keydown', e=>{
+  if(e.key==='Escape') go('home');
+});
+</script>
+</body>
+</html>
